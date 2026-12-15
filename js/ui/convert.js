@@ -58,21 +58,26 @@
     var eqMore = h('button.btn.ghost', { type: 'button', text: 'Voir toutes les unités' });
     var eqAll = false;
 
+    var scrub = h('input', { type: 'range', min: -6, max: 9, step: 0.01, value: 0, 'aria-label': 'Curseur de valeur (échelle logarithmique)' });
+    scrub.addEventListener('input', function () {
+      var v = Math.pow(10, parseFloat(scrub.value)); vFrom.value = String(Number(v.toPrecision(3))).replace('.', ','); st.edited = 'from'; compute();
+    });
+    var scrubBox = h('div.scrub', h('span.hint', { text: '10⁻⁶' }), scrub, h('span.hint', { text: '10⁹' }));
     var cardFrom = h('div.conv-card', h('label.lbl', { for: 'v-from', text: 'De' }), vFrom, bFrom);
     var cardTo = h('div.conv-card.to', h('label.lbl', { for: 'v-to', text: 'Vers' }), vTo, bTo,
       h('button.copy', { type: 'button', 'aria-label': 'Copier le résultat', title: 'Copier', onclick: function () { ui.copy(vTo.value.replace(/ /g, ' '), 'Résultat copié'); } }, ui.icon('copy', 18)));
 
-    root.appendChild(h('div.wrap',
+    root.appendChild(h('div.wrap.conv',
       h('div.view-head', h('h1', { text: 'Convertisseur universel' }),
         h('p.sub', { id: 'conv-stats' })),
       h('div.card.chooser', h('label.lbl', { for: 'qsel', text: 'Grandeur' }), qsel, h('div.gsearch', ui.icon('search', 18), gsearch), gres),
       quick,
       h('div.conv-grid', cardFrom, swap, cardTo),
-      err, line, h('div.actions', favBtn, shareBtn),
+      scrubBox, err, line, h('div.actions', favBtn, shareBtn),
       h('div.cols',
         h('section.card', h('h2', { text: 'Comment ça se calcule ?' }), steps),
         h('section.card', h('h2', { text: 'Les unités expliquées' }), infoFrom, infoTo)),
-      h('section.card', h('h2', { text: 'Équivalences' }), h('p.hint', { text: 'La même valeur dans les autres unités de la grandeur — touchez une ligne pour la choisir comme unité d\'arrivée.' }), eqBody, eqMore)));
+      h('section.card.eqsec', h('h2', { text: 'Équivalences' }), h('p.hint', { text: 'La même valeur dans les autres unités de la grandeur — touchez une ligne pour la choisir comme unité d\'arrivée.' }), eqBody, eqMore)));
 
     ui.$('#conv-stats', root).textContent = TS.fmt.number(U.stats().total, { digits: 3, notation: 'fixed' }).replace(/,.*$/, '') + ' unités reconnues · ' + U.stats().quantities + ' grandeurs · conversions entre toutes les unités de même dimension';
 
@@ -117,6 +122,7 @@
         var back = U.convert(y, st.to, st.from); vFrom.value = fmt(back); st.value = vFrom.value;
       }
       var xv = TS.fmt.parse(vFrom.value);
+      if (xv > 0 && isFinite(xv)) scrub.value = Math.max(-6, Math.min(9, Math.log10(xv)));
       if (!isNaN(xv)) {
         var res = U.convert(xv, st.from, st.to);
         line.textContent = fmt(xv) + ' ' + a.symbol + ' = ' + fmt(res) + ' ' + b.symbol;
@@ -148,14 +154,14 @@
     function equivalents(x) {
       ui.clear(eqBody);
       var q = U.quantities[st.qid], idsList = eqAll ? q.units.slice() : U.list(st.qid), shown = 0;
-      var table = h('table.eqt');
+      var table = h('div.eqgrid');
       idsList.forEach(function (id) {
         if (id === st.from) return;
         if (!eqAll && shown >= 24) return;
         var u; try { u = U.get(id); var v = U.convert(x, st.from, id); } catch (e) { return; }
         shown++;
-        table.appendChild(h('tr', { tabindex: 0, role: 'button', onclick: pick, onkeydown: function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } } },
-          h('td.n', { text: fmt(v) }), h('td.s', { text: u.symbol }), h('td.l', { text: u.name })));
+        table.appendChild(h('button.eqi', { type: 'button', onclick: pick },
+          h('span.eqv', { text: fmt(v) }), h('span.eqs', h('b', { text: u.symbol }), ' ', u.name)));
         function pick() { st.to = id; st.edited = 'from'; refresh(); ui.$('#v-to', root).focus(); }
       });
       eqBody.appendChild(table);

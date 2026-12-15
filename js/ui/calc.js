@@ -16,7 +16,7 @@
     ['4', '4'], ['5', '5'], ['6', '6'], ['×', '*', 'op'],
     ['1', '1'], ['2', '2'], ['3', '3'], ['−', '-', 'op'],
     ['0', '0'], [',', '.'], ['EXP', 'e', 'op'], ['+', '+', 'op'],
-    ['Ans', 'ans', 'op'], [';', ';', 'op'], ['→ unité', ' → ', 'op'], ['=', null, 'eq', 'eval']
+    ['Ans', 'ans', 'op'], [';', ';', 'op'], ['→ u', ' → ', 'op'], ['=', null, 'eq', 'eval']
   ];
 
   function opts() { return TS.Calc.fmtOpts(); }
@@ -134,7 +134,7 @@
       var fnToggle = h('button.btn.ghost.fn-toggle', { type: 'button', 'aria-expanded': 'true', onclick: function () {
         var open = fnGrid.hidden; fnGrid.hidden = !open; fnToggle.setAttribute('aria-expanded', String(open)); fnToggle.textContent = open ? 'Masquer les fonctions' : 'Afficher les fonctions';
       } }, 'Masquer les fonctions');
-      if (coarse && innerWidth < 720) { fnGrid.hidden = true; fnToggle.setAttribute('aria-expanded', 'false'); fnToggle.textContent = 'Afficher les fonctions'; }
+      if (innerWidth < 720) { fnGrid.hidden = true; fnToggle.setAttribute('aria-expanded', 'false'); fnToggle.textContent = 'Afficher les fonctions'; }
 
       inp.addEventListener('input', preview);
       inp.addEventListener('keydown', function (e) {

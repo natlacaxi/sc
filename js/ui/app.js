@@ -5,6 +5,7 @@
 
   function boot() {
     ui.applyTheme();
+    ui.enhanceControls();
     ui.buildNav();
     ui.$('#btn-theme').addEventListener('click', ui.cycleTheme);
     ui.initPwa();

@@ -23,6 +23,8 @@
 
     var modeSel = h('select#pt-mode', { 'aria-label': 'Colorier selon' }, MODES.map(function (m) { return h('option', { value: m[0], text: m[1], selected: m[0] === st.mode }); }));
     var search = h('input.search', { type: 'search', placeholder: 'Rechercher : fer, Fe, 26…', 'aria-label': 'Rechercher un élément', autocomplete: 'off' });
+    var zoomR = h('input', { type: 'range', min: 0.6, max: 1.8, step: 0.05, value: st.zoom, 'aria-label': 'Zoom du tableau' });
+    zoomR.addEventListener('input', function () { st.zoom = parseFloat(zoomR.value); save(); render(); });
     var tRange = h('input', { type: 'range', min: 0, max: 6000, step: 1, value: st.T, 'aria-label': 'Température' });
     var tNum = h('input.num.sm', { type: 'text', inputmode: 'decimal', 'aria-label': 'Température' });
     var tUnit = h('select', { 'aria-label': 'Unité de température' }, [['K', 'K'], ['degC', '°C'], ['degF', '°F']].map(function (u) { return h('option', { value: u[0], text: u[1], selected: u[0] === st.tu }); }));
@@ -39,7 +41,7 @@
 
     root.appendChild(h('div.wrap.wide',
       h('div.view-head', h('h1', { text: 'Tableau périodique interactif' }), h('p.sub', { text: '118 éléments : touchez-en un pour sa fiche, son modèle de Bohr et ses propriétés convertibles.' })),
-      h('div.card.pt-tools', h('div.form-row', h('label', 'Colorier selon', modeSel), h('div.sbox', ui.icon('search', 18), search), viewBtn, h('div.zoom', zout, zin)), tBox),
+      h('div.card.pt-tools', h('div.form-row', h('label', 'Colorier selon', modeSel), h('div.sbox', ui.icon('search', 18), search), viewBtn, h('div.zoom', zout, zoomR, zin)), tBox),
       legend, count, scroll, listEl));
 
     // ---- utilitaires ----
@@ -208,8 +210,8 @@
     search.addEventListener('input', TS.u.debounce(function () { st.q = search.value; render(); }, 90));
     search.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { var r = E.search(search.value)[0]; if (r) openEl(r.z); } });
     viewBtn.addEventListener('click', function () { st.view = st.view === 'table' ? 'list' : 'table'; save(); render(); });
-    zin.addEventListener('click', function () { st.zoom = Math.min(1.8, Math.round((st.zoom + 0.15) * 100) / 100); save(); render(); });
-    zout.addEventListener('click', function () { st.zoom = Math.max(0.6, Math.round((st.zoom - 0.15) * 100) / 100); save(); render(); });
+    zin.addEventListener('click', function () { st.zoom = Math.min(1.8, Math.round((st.zoom + 0.15) * 100) / 100); zoomR.value = st.zoom; save(); render(); });
+    zout.addEventListener('click', function () { st.zoom = Math.max(0.6, Math.round((st.zoom - 0.15) * 100) / 100); zoomR.value = st.zoom; save(); render(); });
     tRange.addEventListener('input', function () { st.T = parseFloat(tRange.value); drawT(); save(); render(); });
     tNum.addEventListener('input', function () { var x = TS.fmt.parse(tNum.value); if (!isNaN(x)) { st.T = Math.max(0, U.convert(x, st.tu, 'K')); tRange.value = Math.min(6000, st.T); save(); render(); } });
     tUnit.addEventListener('change', function () { st.tu = tUnit.value; drawT(); save(); });

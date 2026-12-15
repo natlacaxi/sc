@@ -1,5 +1,5 @@
 /* Fichier généré par tools/python/build_precache.py — ne pas modifier */
-self.TS_VERSION = '2cd9a1ffcb62';
+self.TS_VERSION = '4b5f516869ce';
 self.TS_PRECACHE = [
   "./",
   "favicon.ico",
@@ -12,6 +12,8 @@ self.TS_PRECACHE = [
   "css/components.css",
   "css/convert.css",
   "css/explore.css",
+  "css/fullscreen.css",
+  "css/ios-controls.css",
   "css/layout.css",
   "css/periodic.css",
   "css/responsive.css",
@@ -80,6 +82,7 @@ self.TS_PRECACHE = [
   "js/ui/periodic.js",
   "js/ui/picker.js",
   "js/ui/router.js",
+  "js/ui/select.js",
   "js/ui/theme.js",
   "js/ui/toast.js",
   "js/units/compose.js",

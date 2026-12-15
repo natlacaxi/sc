@@ -10,6 +10,12 @@
       s.addEventListener('change', function () { TS.settings.set(key, isNaN(s.value) || s.value === '' ? s.value : (key === 'digits' ? parseInt(s.value, 10) : s.value)); if (cb) cb(); ui.toast('Réglage enregistré'); });
       return s;
     }
+    function digitsRow() {
+      var lab = h('span.hint', { text: String(TS.settings.get('digits')) });
+      var r = h('input', { type: 'range', min: 4, max: 15, step: 1, value: TS.settings.get('digits'), 'aria-label': 'Chiffres significatifs' });
+      r.addEventListener('input', function () { TS.settings.set('digits', parseInt(r.value, 10)); lab.textContent = r.value; });
+      return h('label', h('span.row-between', 'Chiffres significatifs', lab), r);
+    }
     var installBox = h('div.card.install', h('h2', { text: 'Installer l’application' }),
       h('p', { text: 'TalcoScientis fonctionne comme une vraie application : icône sur l’écran d’accueil, plein écran, et utilisation hors connexion.' }),
       h('button.btn.primary', { type: 'button', onclick: function () { ui.install(); } }, ui.icon('download', 18), ' Installer TalcoScientis'),
@@ -24,7 +30,7 @@
         h('section.card', h('h2', { text: 'Réglages' }),
           h('div.form-col',
             h('label', 'Thème', sel('theme', [['auto', 'Automatique'], ['dark', 'Sombre'], ['light', 'Clair']], ui.applyTheme)),
-            h('label', 'Chiffres significatifs', sel('digits', [4, 6, 8, 10, 12, 15].map(function (d) { return [d, String(d)]; }))),
+            digitsRow(),
             h('label', 'Notation des nombres', sel('notation', [['auto', 'Automatique'], ['sci', 'Scientifique'], ['eng', 'Ingénieur'], ['fixed', 'Décimale']])),
             h('label', 'Angles (calculatrice)', sel('angle', [['deg', 'Degrés'], ['rad', 'Radians'], ['grad', 'Grades']])),
             h('button.btn.ghost', { type: 'button', onclick: function () { if (confirm('Effacer l’historique, les récents et les réglages ?')) { ['settings', 'convert', 'recents', 'pairs', 'calc.history', 'calc.mem', 'pt', 'stats.x', 'stats.y', 'explore.q'].forEach(TS.store.remove); ui.toast('Données locales effacées'); setTimeout(function () { location.reload(); }, 600); } } }, 'Effacer mes données locales'))),

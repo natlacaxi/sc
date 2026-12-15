@@ -1,0 +1,38 @@
+/* Contrôles façon iOS : menu déroulant, feuille d'actions, curseur, interrupteur */
+select.sel-native { position: absolute !important; opacity: 0; pointer-events: none; width: 1px; height: 1px; overflow: hidden; }
+.sel-btn { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; min-height: 44px; padding: .5rem .5rem .5rem .8rem; border: 0; border-radius: 12px; background: var(--fill); color: var(--text); cursor: pointer; text-align: left; font: inherit; }
+.sel-btn:hover { filter: brightness(1.06); } .sel-btn[aria-expanded=true] { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent); } .sel-btn:disabled { opacity: .5; }
+.sel-label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sel-chev { flex: none; width: 24px; height: 24px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 14%, transparent); position: relative; }
+.sel-chev::before, .sel-chev::after { content: ""; position: absolute; left: 8px; width: 6px; height: 6px; border: solid var(--accent); border-width: 0 2px 2px 0; }
+.sel-chev::before { top: 11px; transform: rotate(45deg) scale(.8); } .sel-chev::after { top: 5px; transform: rotate(-135deg) scale(.8); }
+label > .sel-btn, .form-row .sel-btn { margin-top: 0; }
+.sel-menu { position: fixed; z-index: 200; overflow: auto; overscroll-behavior: contain; padding: 6px; border-radius: 16px; background: var(--glass); -webkit-backdrop-filter: saturate(180%) blur(28px); backdrop-filter: saturate(180%) blur(28px);
+  box-shadow: 0 16px 48px rgb(0 0 0 / .35), 0 0 0 .5px var(--line); animation: selpop .14s ease-out; transform-origin: top center; outline: 0; }
+@keyframes selpop { from { opacity: 0; transform: scale(.96) translateY(-4px); } to { opacity: 1; transform: none; } }
+.sel-group { padding: .6rem .7rem .25rem; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.sel-item { display: flex; align-items: center; gap: .4rem; width: 100%; min-height: 40px; padding: .35rem .7rem .35rem .3rem; border: 0; border-radius: 10px; background: transparent; color: var(--text); cursor: pointer; font: inherit; text-align: left; }
+.sel-item:hover, .sel-item:focus-visible { background: var(--accent); color: #fff; outline: 0; } .sel-item.on { font-weight: 600; }
+.sel-check { flex: none; width: 1.4rem; text-align: center; color: var(--accent); font-weight: 700; } .sel-item:hover .sel-check, .sel-item:focus-visible .sel-check { color: #fff; }
+.sel-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sel-back { position: fixed; inset: 0; z-index: 199; background: rgb(0 0 0 / .4); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.sel-menu.sheet { left: 8px; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); top: auto; max-height: 68dvh; border-radius: 22px; padding: 8px 8px 12px; animation: selsheet .22s cubic-bezier(.2, .8, .2, 1); background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.sel-menu.sheet::before { content: ""; display: block; width: 38px; height: 5px; border-radius: 3px; background: var(--line); margin: 2px auto 8px; position: sticky; top: 0; }
+.sel-menu.sheet .sel-item { min-height: 48px; font-size: 1.05rem; } @keyframes selsheet { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* curseur */
+input[type=range] { -webkit-appearance: none; appearance: none; background: transparent; width: 100%; height: 34px; padding: 0; margin: 0; --p: 50%; cursor: pointer; border: 0; box-shadow: none; }
+input[type=range]:focus { box-shadow: none; } input[type=range]:focus-visible { outline: 0; }
+input[type=range]::-webkit-slider-runnable-track { height: 5px; border-radius: 3px; background: linear-gradient(to right, var(--accent) var(--p), var(--fill) var(--p)); }
+input[type=range]::-moz-range-track { height: 5px; border-radius: 3px; background: var(--fill); } input[type=range]::-moz-range-progress { height: 5px; border-radius: 3px; background: var(--accent); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11.5px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 3px 8px rgb(0 0 0 / .3), 0 0 0 .5px rgb(0 0 0 / .08); transition: transform .12s; }
+input[type=range]::-moz-range-thumb { width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 0; box-shadow: 0 3px 8px rgb(0 0 0 / .3); }
+input[type=range]:active::-webkit-slider-thumb { transform: scale(1.12); } input[type=range]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 45%, transparent), 0 3px 8px rgb(0 0 0 / .3); }
+.scrub { display: flex; align-items: center; gap: .7rem; margin: .2rem 0 .8rem; padding: .3rem 1rem; background: var(--card); border-radius: var(--radius); } .scrub input { flex: 1; min-width: 0; }
+.zoom { display: flex; align-items: center; gap: .5rem; flex: 1 1 200px; } .zoom input[type=range] { flex: 1; min-width: 80px; }
+
+/* interrupteur */
+input[type=checkbox] { -webkit-appearance: none; appearance: none; flex: none; width: 51px; height: 31px; border-radius: 16px; background: var(--fill); position: relative; cursor: pointer; transition: background .2s; margin: 0; border: 0; min-height: 0; }
+input[type=checkbox]::after { content: ""; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 5px rgb(0 0 0 / .3); transition: transform .2s; }
+input[type=checkbox]:checked { background: var(--ok); } input[type=checkbox]:checked::after { transform: translateX(20px); }
+label.check { flex-direction: row; align-items: center; gap: .7rem; }
