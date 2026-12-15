@@ -1,11 +1,11 @@
-name: Déployer TalcoScientis sur GitHub Pages
+name: TalcoScientis - dézipper et publier
 
 on:
   push:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -22,53 +22,64 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Dézipper le site
+      # 1) Dézippe l'archive du site et ÉCRASE les fichiers existants du dépôt
+      - name: Dézipper et écraser les fichiers du dépôt
         run: |
-          mkdir -p _site
-          # Le site peut être fourni en .zip, en texte (TalcoScientis.txt = zip en base64) ou déjà dézippé
+          set -e
+          shopt -s dotglob nullglob
+          ZIPS=$(find . -path ./.git -prune -o -path ./.github -prune -o -type f -iname '*.zip' -print | sort)
           if [ -f TalcoScientis.txt ]; then
-            echo "Décodage de TalcoScientis.txt"
-            base64 -d TalcoScientis.txt > site-decode.zip
-            unzip -q -o site-decode.zip -d _site
-            rm -f site-decode.zip
-          else
-            # on essaie d'abord TalcoScientis.zip, puis n'importe quel .zip du dépôt
-            ZIPS=$(find . -path ./_site -prune -o -type f -iname '*.zip' -print | sort)
-            for z in $ZIPS; do
-              echo "Archive : $z"
-              unzip -q -o "$z" -d _site || true
-            done
-            if [ -z "$ZIPS" ]; then
-              echo "Aucune archive : le dépôt est publié tel quel"
-              rsync -a --exclude=.git --exclude=.github --exclude=_site ./ _site/
-            fi
+            base64 -d TalcoScientis.txt > _decode.zip && ZIPS="$ZIPS ./_decode.zip"
           fi
+          if [ -z "$ZIPS" ]; then echo "Aucune archive : on publie le dépôt tel quel"; exit 0; fi
+
+          rm -rf /tmp/x && mkdir -p /tmp/x
+          for z in $ZIPS; do echo "Archive : $z"; unzip -q -o "$z" -d /tmp/x || true; done
           # archives imbriquées (zip dans un zip)
           for i in 1 2 3; do
-            N=$(find _site -type f -iname '*.zip' | head -n 1)
+            N=$(find /tmp/x -type f -iname '*.zip' | head -n 1)
             [ -z "$N" ] && break
             echo "Archive imbriquée : $N"
             d=$(dirname "$N"); unzip -q -o "$N" -d "$d" && rm -f "$N"
           done
-          rm -rf _site/__MACOSX
-          # si index.html n'est pas à la racine, on remonte le dossier qui le contient
-          if [ ! -f _site/index.html ]; then
-            IDX=$(find _site -maxdepth 4 -type f -name index.html | awk '{print length, $0}' | sort -n | head -n 1 | cut -d' ' -f2-)
-            if [ -n "$IDX" ]; then
-              dir=$(dirname "$IDX"); echo "index.html trouvé dans $dir"
-              mkdir -p _site2 && shopt -s dotglob && cp -a "$dir"/. _site2/ && rm -rf _site && mv _site2 _site
-            fi
-          fi
-          test -f _site/index.html || { echo "ERREUR : index.html introuvable après dézippage"; find _site | head -50; exit 1; }
-          touch _site/.nojekyll
-          echo "Fichiers publiés :"; find _site -maxdepth 1 | sort
+          rm -rf /tmp/x/__MACOSX
+          # dossier racine du site = celui qui contient index.html (le moins profond)
+          IDX=$(find /tmp/x -maxdepth 5 -type f -name index.html | awk '{print length, $0}' | sort -n | head -n 1 | cut -d' ' -f2-)
+          if [ -z "$IDX" ]; then echo "ERREUR : index.html introuvable dans l'archive"; find /tmp/x | head -40; exit 1; fi
+          SRC=$(dirname "$IDX"); echo "Racine du site : $SRC"
+          # copie dans le dépôt en écrasant (sans toucher à .git ni à .github)
+          (cd "$SRC" && tar -cf - --exclude=./.git --exclude=./.github .) | tar -xf - -C .
+          touch .nojekyll
+          # supprime les archives du dépôt (elles sont maintenant dézippées)
+          rm -f _decode.zip TalcoScientis.txt
+          for z in $ZIPS; do rm -f "$z"; done
+          test -f index.html
 
-      - name: Générer la liste de cache hors ligne
-        run: python3 _site/tools/python/build_precache.py _site || true
+      # 2) Enregistre les fichiers dézippés dans le dépôt (la branche Pages les affichera aussi)
+      - name: Enregistrer les fichiers dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.github'
+          if git diff --cached --quiet; then echo "Rien à enregistrer"; else
+            git commit -q -m "TalcoScientis : fichiers dézippés [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}" || echo "Push impossible (branche protégée ?) : la publication continue"
+          fi
+
+      # 3) Prépare et publie le site
+      - name: Préparer le site
+        run: |
+          rm -rf _site && mkdir _site
+          tar -cf - --exclude=./.git --exclude=./.github --exclude=./_site --exclude='*.zip' --exclude=./LISEZMOI.md . | tar -xf - -C _site
+          touch _site/.nojekyll
+          python3 _site/tools/python/build_precache.py _site || true
+          echo "Fichiers publiés :"; ls -A _site
 
       - uses: actions/configure-pages@v5
+        continue-on-error: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
