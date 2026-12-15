@@ -1,0 +1,57 @@
+name: Déployer TalcoScientis sur GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dézipper le site
+        run: |
+          mkdir -p _site
+          ZIP=$(find . -maxdepth 1 -type f -iname '*.zip' | head -n 1)
+          if [ -n "$ZIP" ]; then
+            echo "Archive trouvée : $ZIP"
+            unzip -q -o "$ZIP" -d _site
+          else
+            echo "Aucun .zip à la racine : le dépôt est publié tel quel"
+            rsync -a --exclude=.git --exclude=.github --exclude=_site ./ _site/
+          fi
+          rm -rf _site/__MACOSX
+          # si le zip contenait un dossier unique, on le remonte d'un niveau
+          if [ ! -f _site/index.html ]; then
+            sub=$(find _site -mindepth 1 -maxdepth 1 -type d | head -n 1)
+            if [ -n "$sub" ] && [ -f "$sub/index.html" ]; then
+              shopt -s dotglob; mv "$sub"/* _site/; rmdir "$sub"
+            fi
+          fi
+          test -f _site/index.html || { echo "index.html introuvable après dézippage"; exit 1; }
+          touch _site/.nojekyll
+          echo "Fichiers publiés :"; find _site -maxdepth 1 | sort
+
+      - name: Générer la liste de cache hors ligne
+        run: python3 _site/tools/python/build_precache.py _site || true
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
