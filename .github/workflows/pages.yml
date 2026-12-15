@@ -2,7 +2,6 @@ name: Déployer TalcoScientis sur GitHub Pages
 
 on:
   push:
-    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -26,23 +25,41 @@ jobs:
       - name: Dézipper le site
         run: |
           mkdir -p _site
-          ZIP=$(find . -maxdepth 1 -type f -iname '*.zip' | head -n 1)
-          if [ -n "$ZIP" ]; then
-            echo "Archive trouvée : $ZIP"
-            unzip -q -o "$ZIP" -d _site
+          # Le site peut être fourni en .zip, en texte (TalcoScientis.txt = zip en base64) ou déjà dézippé
+          if [ -f TalcoScientis.txt ]; then
+            echo "Décodage de TalcoScientis.txt"
+            base64 -d TalcoScientis.txt > site-decode.zip
+            unzip -q -o site-decode.zip -d _site
+            rm -f site-decode.zip
           else
-            echo "Aucun .zip à la racine : le dépôt est publié tel quel"
-            rsync -a --exclude=.git --exclude=.github --exclude=_site ./ _site/
-          fi
-          rm -rf _site/__MACOSX
-          # si le zip contenait un dossier unique, on le remonte d'un niveau
-          if [ ! -f _site/index.html ]; then
-            sub=$(find _site -mindepth 1 -maxdepth 1 -type d | head -n 1)
-            if [ -n "$sub" ] && [ -f "$sub/index.html" ]; then
-              shopt -s dotglob; mv "$sub"/* _site/; rmdir "$sub"
+            # on essaie d'abord TalcoScientis.zip, puis n'importe quel .zip du dépôt
+            ZIPS=$(find . -path ./_site -prune -o -type f -iname '*.zip' -print | sort)
+            for z in $ZIPS; do
+              echo "Archive : $z"
+              unzip -q -o "$z" -d _site || true
+            done
+            if [ -z "$ZIPS" ]; then
+              echo "Aucune archive : le dépôt est publié tel quel"
+              rsync -a --exclude=.git --exclude=.github --exclude=_site ./ _site/
             fi
           fi
-          test -f _site/index.html || { echo "index.html introuvable après dézippage"; exit 1; }
+          # archives imbriquées (zip dans un zip)
+          for i in 1 2 3; do
+            N=$(find _site -type f -iname '*.zip' | head -n 1)
+            [ -z "$N" ] && break
+            echo "Archive imbriquée : $N"
+            d=$(dirname "$N"); unzip -q -o "$N" -d "$d" && rm -f "$N"
+          done
+          rm -rf _site/__MACOSX
+          # si index.html n'est pas à la racine, on remonte le dossier qui le contient
+          if [ ! -f _site/index.html ]; then
+            IDX=$(find _site -maxdepth 4 -type f -name index.html | awk '{print length, $0}' | sort -n | head -n 1 | cut -d' ' -f2-)
+            if [ -n "$IDX" ]; then
+              dir=$(dirname "$IDX"); echo "index.html trouvé dans $dir"
+              mkdir -p _site2 && shopt -s dotglob && cp -a "$dir"/. _site2/ && rm -rf _site && mv _site2 _site
+            fi
+          fi
+          test -f _site/index.html || { echo "ERREUR : index.html introuvable après dézippage"; find _site | head -50; exit 1; }
           touch _site/.nojekyll
           echo "Fichiers publiés :"; find _site -maxdepth 1 | sort
 
