@@ -1,0 +1,924 @@
+# id	symbole	noms|alias	facteur_SI	decalage	dimension	grandeur	prefixable	binaire
+m	m	mètre|metre|meter	1	0	1,0,0,0,0,0,0,0,0	length	1	0
+in	in	pouce|inch|inches	0.025399999999999999	0	1,0,0,0,0,0,0,0,0	length	0	0
+ft	ft	pied|foot|feet	0.30480000000000002	0	1,0,0,0,0,0,0,0,0	length	0	0
+yd	yd	yard|verge	0.91439999999999999	0	1,0,0,0,0,0,0,0,0	length	0	0
+mi	mi	mile|mille terrestre|statute mile	1609.3440000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+nmi	NM	mille marin|nautical mile|mille nautique	1852	0	1,0,0,0,0,0,0,0,0	length	0	0
+au	ua	unité astronomique|au|astronomical unit	149597870700	0	1,0,0,0,0,0,0,0,0	length	0	0
+ly	al	année-lumière|annee-lumiere|light-year	9460730472580800	0	1,0,0,0,0,0,0,0,0	length	1	0
+pc	pc	parsec	30856775814913672	0	1,0,0,0,0,0,0,0,0	length	1	0
+angstrom	Å	ångström|angstrom	1e-10	0	1,0,0,0,0,0,0,0,0	length	0	0
+thou	thou	millième de pouce|thou|mil (US)	0.000025400000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+fermi	fermi	fermi|femtomètre (fermi)	1.0000000000000001e-15	0	1,0,0,0,0,0,0,0,0	length	0	0
+micron	micron	micron	9.9999999999999995e-7	0	1,0,0,0,0,0,0,0,0	length	0	0
+xunit	xu	unité X|x unit|siegbahn	1.0021e-13	0	1,0,0,0,0,0,0,0,0	length	0	0
+bohr	a₀	rayon de Bohr|bohr|unité atomique de longueur	5.2917721090299998e-11	0	1,0,0,0,0,0,0,0,0	length	0	0
+re	r_e	rayon classique de l'électron	2.8179403262e-15	0	1,0,0,0,0,0,0,0,0	length	0	0
+lp	ℓP	longueur de Planck|planck length	1.6162550000000001e-35	0	1,0,0,0,0,0,0,0,0	length	0	0
+hand	hh	paume (cheval)|hand|main	0.1016	0	1,0,0,0,0,0,0,0,0	length	0	0
+link	lnk	maillon (de Gunter)|link	0.20116800000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+rod	rod	perche anglaise|rod|pole|perch	5.0292000000000003	0	1,0,0,0,0,0,0,0,0	length	0	0
+chain	chain	chaîne de Gunter|chain	20.116800000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+furlong	fur	furlong|stade (anglais)	201.16800000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+league	lea	lieue anglaise|league	4828.0320000000002	0	1,0,0,0,0,0,0,0,0	length	0	0
+line_in	line	ligne (1/12 de pouce)|line	0.0021166666666666664	0	1,0,0,0,0,0,0,0,0	length	0	0
+barleycorn	barleycorn	grain d'orge|barleycorn	0.0084666666666666657	0	1,0,0,0,0,0,0,0,0	length	0	0
+nail	nail	nail (drapier)|clou	0.057149999999999999	0	1,0,0,0,0,0,0,0,0	length	0	0
+span	span	empan|span	0.2286	0	1,0,0,0,0,0,0,0,0	length	0	0
+cubit	cubit	coudée|cubit	0.4572	0	1,0,0,0,0,0,0,0,0	length	0	0
+ell	ell	aune anglaise|ell	1.143	0	1,0,0,0,0,0,0,0,0	length	0	0
+fathom	ftm	brasse|fathom	1.8288	0	1,0,0,0,0,0,0,0,0	length	0	0
+cable	cbl	encablure|cable|cable length	185.19999999999999	0	1,0,0,0,0,0,0,0,0	length	0	0
+ft_us	ft(US)	pied américain (arpentage)|us survey foot	0.30480060960121919	0	1,0,0,0,0,0,0,0,0	length	0	0
+mi_us	mi(US)	mile américain (arpentage)|us survey mile	1609.3472186944373	0	1,0,0,0,0,0,0,0,0	length	0	0
+pica	pica	pica|cicéro anglo-saxon	0.0042333333333333329	0	1,0,0,0,0,0,0,0,0	length	0	0
+pt	pt	point typographique|point|point pica|point DTP	0.00035277777777777776	0	1,0,0,0,0,0,0,0,0	length	0	0
+twip	twip	twip	0.000017638888888888889	0	1,0,0,0,0,0,0,0,0	length	0	0
+px	px	pixel CSS|px|pixel	0.0002645833333333333	0	1,0,0,0,0,0,0,0,0	length	0	0
+didot	didot	point Didot|didot	0.00037597150000000002	0	1,0,0,0,0,0,0,0,0	length	0	0
+cicero	cicéro	cicéro|cicero	0.004511658	0	1,0,0,0,0,0,0,0,0	length	0	0
+paris_pt	pointure	point de Paris (pointure)|pointure	0.0066666666666666671	0	1,0,0,0,0,0,0,0,0	length	0	0
+ligne_roi	lignefr	ligne (ancien régime)	0.0022558000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+pouce_roi	pouce	pouce du roi|pouce (ancien régime)	0.02707	0	1,0,0,0,0,0,0,0,0	length	0	0
+pied_roi	pied	pied du roi|pied de roi	0.32484000000000002	0	1,0,0,0,0,0,0,0,0	length	0	0
+toise	toise	toise|toise de Paris	1.9490000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+aune_paris	aune	aune de Paris|aune	1.1879999999999999	0	1,0,0,0,0,0,0,0,0	length	0	0
+perche_paris	perche	perche de Paris|perche	5.8470000000000004	0	1,0,0,0,0,0,0,0,0	length	0	0
+lieue_paris	lieue	lieue de Paris|lieue de poste|lieue	3898	0	1,0,0,0,0,0,0,0,0	length	0	0
+lieue_marine	lm	lieue marine	5556	0	1,0,0,0,0,0,0,0,0	length	0	0
+shaku	shaku	shaku	0.30303030303030304	0	1,0,0,0,0,0,0,0,0	length	0	0
+sun	sun	sun	0.030303030303030304	0	1,0,0,0,0,0,0,0,0	length	0	0
+ken	ken	ken	1.8181818181818181	0	1,0,0,0,0,0,0,0,0	length	0	0
+jo	jō	jō	3.0303030303030303	0	1,0,0,0,0,0,0,0,0	length	0	0
+cho	chō	chō	109.09090909090909	0	1,0,0,0,0,0,0,0,0	length	0	0
+ri	ri	ri	3927.2727272727275	0	1,0,0,0,0,0,0,0,0	length	0	0
+chi	chi	chi (pied chinois)	0.33333333333333331	0	1,0,0,0,0,0,0,0,0	length	0	0
+cun	cun	cun (pouce chinois)	0.033333333333333333	0	1,0,0,0,0,0,0,0,0	length	0	0
+zhang	zhang	zhang	3.3333333333333335	0	1,0,0,0,0,0,0,0,0	length	0	0
+li	li	li (chinois)	500	0	1,0,0,0,0,0,0,0,0	length	0	0
+verst	verste	verste|verst	1066.8	0	1,0,0,0,0,0,0,0,0	length	0	0
+sazhen	sagène	sagène|sazhen	2.1335999999999999	0	1,0,0,0,0,0,0,0,0	length	0	0
+arshin	archine	archine|arshin	0.71120000000000005	0	1,0,0,0,0,0,0,0,0	length	0	0
+vershok	verchok	verchok|vershok	0.044450000000000003	0	1,0,0,0,0,0,0,0,0	length	0	0
+stadion	stade	stade (grec)|stadion	185	0	1,0,0,0,0,0,0,0,0	length	0	0
+mille_romain	mp	mille romain|mille passus	1481.5	0	1,0,0,0,0,0,0,0,0	length	0	0
+passus	passus	pas romain|passus	1.4815	0	1,0,0,0,0,0,0,0,0	length	0	0
+pes	pes	pied romain|pes	0.29630000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+coudee_roy	coudée	coudée royale égyptienne	0.52359999999999995	0	1,0,0,0,0,0,0,0,0	length	0	0
+r_earth	R⊕	rayon terrestre équatorial	6378137	0	1,0,0,0,0,0,0,0,0	length	0	0
+r_earth_mean	R⊕m	rayon terrestre moyen	6371008.7999999998	0	1,0,0,0,0,0,0,0,0	length	0	0
+r_moon	R☾	rayon lunaire	1737400	0	1,0,0,0,0,0,0,0,0	length	0	0
+r_sun	R☉	rayon solaire	695700000	0	1,0,0,0,0,0,0,0,0	length	0	0
+r_jup	R♃	rayon de Jupiter	71492000	0	1,0,0,0,0,0,0,0,0	length	0	0
+ld	LD	distance lunaire|lunar distance	384399000	0	1,0,0,0,0,0,0,0,0	length	0	0
+ls	s-lum	seconde-lumière|light-second	299792458	0	1,0,0,0,0,0,0,0,0	length	0	0
+lmin	min-lum	minute-lumière|light-minute	17987547480	0	1,0,0,0,0,0,0,0,0	length	0	0
+lh	h-lum	heure-lumière|light-hour	1079252848800	0	1,0,0,0,0,0,0,0,0	length	0	0
+lday	j-lum	jour-lumière|light-day	25902068371200	0	1,0,0,0,0,0,0,0,0	length	0	0
+smoot	smoot	smoot	1.7018	0	1,0,0,0,0,0,0,0,0	length	0	0
+foot_field	terrain	terrain de football (FIFA)	105	0	1,0,0,0,0,0,0,0,0	length	0	0
+eiffel	tourEiffel	tour Eiffel (hauteur)	330	0	1,0,0,0,0,0,0,0,0	length	0	0
+ha	ha	hectare	10000	0	2,0,0,0,0,0,0,0,0	area	0	0
+are	a	are	100	0	2,0,0,0,0,0,0,0,0	area	1	0
+acre	ac	acre	4046.8564224000002	0	2,0,0,0,0,0,0,0,0	area	0	0
+barn	b	barn|grange	9.9999999999999997e-29	0	2,0,0,0,0,0,0,0,0	area	1	0
+sqin	sq in	pouce carré|square inch	0.00064515999999999998	0	2,0,0,0,0,0,0,0,0	area	0	0
+sqft	sq ft	pied carré|square foot	0.092903040000000006	0	2,0,0,0,0,0,0,0,0	area	0	0
+sqyd	sq yd	yard carré|square yard	0.83612735999999999	0	2,0,0,0,0,0,0,0,0	area	0	0
+sqmi	sq mi	mile carré|square mile	2589988.1103360001	0	2,0,0,0,0,0,0,0,0	area	0	0
+sqrod	sq rd	perche carrée|square rod	25.29285264	0	2,0,0,0,0,0,0,0,0	area	0	0
+sqchain	sq ch	chaîne carrée|square chain	404.68564223999999	0	2,0,0,0,0,0,0,0,0	area	0	0
+rood	rood	rood	1011.7141056	0	2,0,0,0,0,0,0,0,0	area	0	0
+section	section	section (arpentage US)|section	2589988.1103360001	0	2,0,0,0,0,0,0,0,0	area	0	0
+township	twp	township	93239571.972000003	0	2,0,0,0,0,0,0,0,0	area	0	0
+cmil	cmil	circular mil|mil circulaire	5.0670747909749771e-1	0	2,0,0,0,0,0,0,0,0	area	0	0
+dunam	dunam	dounam|dunam	1000	0	2,0,0,0,0,0,0,0,0	area	0	0
+mu	mu	mu (chinois)	666.66666666666663	0	2,0,0,0,0,0,0,0,0	area	0	0
+qing	qing	qing	66666.666666666657	0	2,0,0,0,0,0,0,0,0	area	0	0
+tsubo	tsubo	tsubo	3.3057851239669422	0	2,0,0,0,0,0,0,0,0	area	0	0
+tatami	tatami	tatami|jō (surface)	1.6528925619834711	0	2,0,0,0,0,0,0,0,0	area	0	0
+arpent	arpent	arpent de Paris|arpent	3418.8000000000002	0	2,0,0,0,0,0,0,0,0	area	0	0
+foot_pitch	terrain	terrain de football (FIFA)	7140	0	2,0,0,0,0,0,0,0,0	area	0	0
+tennis_court	court	court de tennis	260.75690000000003	0	2,0,0,0,0,0,0,0,0	area	0	0
+paris_area	Paris	Paris intra-muros	105400000	0	2,0,0,0,0,0,0,0,0	area	0	0
+france_area	France	France métropolitaine	551695000000	0	2,0,0,0,0,0,0,0,0	area	0	0
+L	L	litre|liter|litre (l)	0.001	0	3,0,0,0,0,0,0,0,0	volume	1	0
+gal_us	gal	gallon américain|gallon US|gallon	0.0037854117840000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+gal_uk	gal UK	gallon impérial|gallon UK|imperial gallon	0.00454609	0	3,0,0,0,0,0,0,0,0	volume	0	0
+qt_us	qt	quart américain|quart (US)|us quart	0.00094635294600000004	0	3,0,0,0,0,0,0,0,0	volume	0	0
+pt_us	pt(US)	pinte américaine|pinte (US)|pint	0.00047317647300000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cup_us	cup	tasse américaine|cup (US)|cup	0.00023658823650000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+floz_us	fl oz	once liquide américaine|fl oz|fluid ounce	0.000029573529562500001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tbsp_us	tbsp	cuillère à soupe américaine|tablespoon (US)	0.000014786764781250001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tsp_us	tsp	cuillère à café américaine|teaspoon (US)	0.0000049289215937499996	0	3,0,0,0,0,0,0,0,0	volume	0	0
+gill_us	gi	gill américain|gill (US)	0.00011829411825	0	3,0,0,0,0,0,0,0,0	volume	0	0
+minim_us	min(US)	minime|minim	6.1611519921875003e-8	0	3,0,0,0,0,0,0,0,0	volume	0	0
+fldr_us	fl dr	drachme liquide|fluid dram	0.0000036966911953125001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+shot_us	shot	shot (verre à liqueur US)|jigger	0.000044360294300000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+bbl	bbl	baril de pétrole|oil barrel|baril	0.15898729492800001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+bbl_us	bbl(liq)	baril américain (liquide)|barrel	0.11924047119599999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+bbl_beer	bbl(bière)	baril de bière US|beer barrel	0.117347765304	0	3,0,0,0,0,0,0,0,0	volume	0	0
+hogshead	hhd	muid américain|hogshead	0.23848094239199999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+drum	fût55	fût de 55 gallons|drum	0.20819763999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+bu_us	bu	boisseau américain|bushel (US)|bushel	0.03523907016688	0	3,0,0,0,0,0,0,0,0	volume	0	0
+peck_us	pk	peck américain|peck	0.0088097675417200001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+dqt_us	dry qt	quart sec américain|dry quart	0.001101220942715	0	3,0,0,0,0,0,0,0,0	volume	0	0
+dpt_us	dry pt	pinte sèche américaine|dry pint	0.0005506104713575	0	3,0,0,0,0,0,0,0,0	volume	0	0
+bu_uk	bu UK	boisseau impérial|bushel (UK)	0.03636872	0	3,0,0,0,0,0,0,0,0	volume	0	0
+qt_uk	qt UK	quart impérial|quart (UK)	0.0011365225	0	3,0,0,0,0,0,0,0,0	volume	0	0
+pt_uk	pt UK	pinte impériale|pint (UK)|pinte anglaise	0.00056826125	0	3,0,0,0,0,0,0,0,0	volume	0	0
+gill_uk	gi UK	gill impérial|gill (UK)	0.0001420653125	0	3,0,0,0,0,0,0,0,0	volume	0	0
+floz_uk	fl oz UK	once liquide impériale|fl oz (UK)	0.000028413062500000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tbsp_uk	tbsp UK	cuillère à soupe impériale|tablespoon (UK)	0.0000177581640625	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cup_metric	tasse	tasse métrique|cup (metric)	0.00025000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cup_uk	cup UK	tasse impériale|cup (UK)	0.000284130625	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tbsp_m	c.à.s	cuillère à soupe|cuillère à soupe (c. à s.)|tablespoon	0.000015	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tsp_m	c.à.c	cuillère à café|cuillère à café (c. à c.)|teaspoon	0.0000050000000000000004	0	3,0,0,0,0,0,0,0,0	volume	0	0
+dash	dash	pincée liquide|dash	6.1611500000000001e-7	0	3,0,0,0,0,0,0,0,0	volume	0	0
+drop	goutte	goutte|drop	4.9999999999999998e-8	0	3,0,0,0,0,0,0,0,0	volume	0	0
+verre	verre	verre à eau	0.00020000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cuin	cu in	pouce cube|cubic inch	0.000016387063999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cuft	cu ft	pied cube|cubic foot	0.028316846592000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cuyd	cu yd	yard cube|cubic yard	0.76455485798400002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cumi	cu mi	mile cube|cubic mile	4168181825.4405799	0	3,0,0,0,0,0,0,0,0	volume	0	0
+acre_ft	ac·ft	acre-pied|acre-foot	1233.4818375475199	0	3,0,0,0,0,0,0,0,0	volume	0	0
+boardft	fbm	pied-planche|board foot	0.0023597372160000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cord	cord	corde de bois|cord	3.6245563637760001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+stere	stère	stère	1	0	3,0,0,0,0,0,0,0,0	volume	0	0
+bottle	bouteille	bouteille de vin|bouteille	0.00075000000000000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+magnum	magnum	magnum	0.0015	0	3,0,0,0,0,0,0,0,0	volume	0	0
+jeroboam	jéroboam	jéroboam	0.0030000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+rehoboam	réhoboam	réhoboam	0.0044999999999999997	0	3,0,0,0,0,0,0,0,0	volume	0	0
+mathusalem	mathusalem	mathusalem	0.0060000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+salmanazar	salmanazar	salmanazar	0.0089999999999999993	0	3,0,0,0,0,0,0,0,0	volume	0	0
+balthazar	balthazar	balthazar	0.012	0	3,0,0,0,0,0,0,0,0	volume	0	0
+nabuchodonosor	nabucho	nabuchodonosor	0.014999999999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+barrique	barrique	barrique bordelaise	0.22500000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+piece_bourg	pièce	pièce bourguignonne	0.22800000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tonneau	tonneau	tonneau (vin)	0.90000000000000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+muid_paris	muid	muid de Paris (vin)|muid	0.26800000000000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+pinte_paris	pinte	pinte de Paris	0.93000000000000005	0	3,0,0,0,0,0,0,0,0	volume	0	0
+olympic_pool	piscine	piscine olympique	2500	0	3,0,0,0,0,0,0,0,0	volume	0	0
+pc3	pc³	parsec cube	2.9379989460963469e+49	0	3,0,0,0,0,0,0,0,0	volume	0	0
+planck_vol	ℓP³	volume de Planck	4.2221109750977819e-105	0	3,0,0,0,0,0,0,0,0	volume	0	0
+rad	rad	radian	1	0	0,0,0,0,0,0,0,1,0	angle	1	0
+deg	°	degré|degree|degrés	0.017453292519943295	0	0,0,0,0,0,0,0,1,0	angle	0	0
+gon	gon	grade|gon|gradian	0.015707963267948967	0	0,0,0,0,0,0,0,1,0	angle	0	0
+arcmin	′	minute d'arc|arcminute	0.00029088820866572158	0	0,0,0,0,0,0,0,1,0	angle	0	0
+arcsec	″	seconde d'arc|arcsecond	0.0000048481368110953598	0	0,0,0,0,0,0,0,1,0	angle	1	0
+turn	tr	tour|révolution|turn	6.2831853071795862	0	0,0,0,0,0,0,0,1,0	angle	0	0
+quadrant	quad	quadrant|angle droit	1.5707963267948966	0	0,0,0,0,0,0,0,1,0	angle	0	0
+sextant	sext	sextant	1.0471975511965976	0	0,0,0,0,0,0,0,1,0	angle	0	0
+octant	oct	octant	0.78539816339744828	0	0,0,0,0,0,0,0,1,0	angle	0	0
+compass_pt	pt compas	point de compas|rhumb	0.19634954084936207	0	0,0,0,0,0,0,0,1,0	angle	0	0
+mil_nato	mil	milliradian OTAN|mil (OTAN)	0.00098174770424681044	0	0,0,0,0,0,0,0,1,0	angle	0	0
+mil_ussr	mil(URSS)	mil (ex-URSS)	0.0010471975511965976	0	0,0,0,0,0,0,0,1,0	angle	0	0
+mil_swe	streck	streck (Suède)	0.00099733100113961679	0	0,0,0,0,0,0,0,1,0	angle	0	0
+hour_angle	h(angle)	heure (angle horaire)	0.26179938779914941	0	0,0,0,0,0,0,0,1,0	angle	0	0
+min_angle	min(angle)	minute de temps (angle)	0.0043633231299858239	0	0,0,0,0,0,0,0,1,0	angle	0	0
+sec_angle	s(angle)	seconde de temps (angle)	0.000072722052166430395	0	0,0,0,0,0,0,0,1,0	angle	0	0
+zodiac	signe	signe du zodiaque|zodiaque	0.52359877559829882	0	0,0,0,0,0,0,0,1,0	angle	0	0
+sr	sr	stéradian|steradian	1	0	0,0,0,0,0,0,0,2,0	solidangle	1	0
+sphere	sphère	sphère entière|spat	12.566370614359172	0	0,0,0,0,0,0,0,2,0	solidangle	0	0
+hemisphere	hémisph.	hémisphère	6.2831853071795862	0	0,0,0,0,0,0,0,2,0	solidangle	0	0
+deg2	deg²	degré carré|square degree	0.00030461741978670857	0	0,0,0,0,0,0,0,2,0	solidangle	0	0
+arcmin2	arcmin²	minute d'arc carrée	8.4615949940752373e-8	0	0,0,0,0,0,0,0,2,0	solidangle	0	0
+arcsec2	arcsec²	seconde d'arc carrée	2.3504430539097885e-11	0	0,0,0,0,0,0,0,2,0	solidangle	0	0
+rpm_a	tr/min	tour par minute (vitesse angulaire)|rpm|tr/min	0.10471975511965977	0	0,0,-1,0,0,0,0,1,0	angvel	0	0
+rps_a	tr/s	tour par seconde (vitesse angulaire)|rps|tr/s	6.2831853071795862	0	0,0,-1,0,0,0,0,1,0	angvel	0	0
+rph_a	tr/h	tour par heure|rph	0.0017453292519943296	0	0,0,-1,0,0,0,0,1,0	angvel	0	0
+rpd_a	tr/j	tour par jour	0.000072722052166430395	0	0,0,-1,0,0,0,0,1,0	angvel	0	0
+earth_rot	Ω⊕	vitesse de rotation de la Terre	0.000072921159000000004	0	0,0,-1,0,0,0,0,1,0	angvel	0	0
+g	g	gramme|gram	0.001	0	0,1,0,0,0,0,0,0,0	mass	1	0
+t	t	tonne|tonne métrique|metric ton	1000	0	0,1,0,0,0,0,0,0,0	mass	1	0
+q	q	quintal	100	0	0,1,0,0,0,0,0,0,0	mass	0	0
+ct	ct	carat|carat métrique	0.00020000000000000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+gr	gr	grain|grain (masse)	0.000064798909999999995	0	0,1,0,0,0,0,0,0,0	mass	0	0
+dr	dr	drachme avoirdupois|dram	0.0017718451953125001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+oz	oz	once|ounce|once avoirdupois	0.028349523125000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+lb	lb	livre anglo-saxonne|pound|livre avoirdupois	0.45359237000000002	0	0,1,0,0,0,0,0,0,0	mass	0	0
+st	st	stone	6.3502931800000004	0	0,1,0,0,0,0,0,0,0	mass	0	0
+qtr_uk	qtr	quarter (UK)	12.700586360000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+cwt_us	cwt	quintal court US|short hundredweight|cwt	45.359237	0	0,1,0,0,0,0,0,0,0	mass	0	0
+cwt_uk	cwt UK	quintal long|long hundredweight	50.802345440000003	0	0,1,0,0,0,0,0,0,0	mass	0	0
+ton_us	tn	tonne courte US|short ton|ton	907.18474000000003	0	0,1,0,0,0,0,0,0,0	mass	0	0
+ton_uk	tn UK	tonne longue|long ton|ton impériale	1016.0469088	0	0,1,0,0,0,0,0,0,0	mass	0	0
+slug	slug	slug	14.59390294	0	0,1,0,0,0,0,0,0,0	mass	0	0
+dwt	dwt	pennyweight	0.0015551738400000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+ozt	oz t	once troy|troy ounce	0.031103476800000002	0	0,1,0,0,0,0,0,0,0	mass	0	0
+lbt	lb t	livre troy|troy pound	0.37324172160000002	0	0,1,0,0,0,0,0,0,0	mass	0	0
+scruple	℈	scrupule|scruple	0.0012959782	0	0,1,0,0,0,0,0,0,0	mass	0	0
+dr_ap	ʒ	drachme d'apothicaire|apothecaries' dram	0.0038879346000000002	0	0,1,0,0,0,0,0,0,0	mass	0	0
+Da	Da	dalton|unité de masse atomique|uma|amu|u	1.6605390666e-27	0	0,1,0,0,0,0,0,0,0	mass	1	0
+m_e	mₑ	masse de l'électron	9.1093837015000008e-31	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_p	mₚ	masse du proton	1.6726219236900001e-27	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_n	mₙ	masse du neutron	1.67492749804e-27	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_planck	m_P	masse de Planck	2.1764340000000001e-8	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_moon	M☾	masse lunaire	7.3419999999999997e+22	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_earth	M⊕	masse terrestre	5.9722000000000002e+24	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_jup	M♃	masse de Jupiter	1.89813e+27	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_sun	M☉	masse solaire	1.98847e+30	0	0,1,0,0,0,0,0,0,0	mass	1	0
+livre_m	lb(m)	livre métrique	0.5	0	0,1,0,0,0,0,0,0,0	mass	0	0
+once_paris	once	once (ancien régime)	0.030594	0	0,1,0,0,0,0,0,0,0	mass	0	0
+livre_paris	livre	livre poids de marc|livre de Paris	0.48951	0	0,1,0,0,0,0,0,0,0	mass	0	0
+gros	gros	gros (ancien régime)	0.0038240000000000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+marc	marc	marc (ancien régime)	0.24475	0	0,1,0,0,0,0,0,0,0	mass	0	0
+tola	tola	tola	0.0116638	0	0,1,0,0,0,0,0,0,0	mass	0	0
+seer	seer	seer	0.93310499999999996	0	0,1,0,0,0,0,0,0,0	mass	0	0
+maund	maund	maund	37.324199999999998	0	0,1,0,0,0,0,0,0,0	mass	0	0
+jin	jin	jin (livre chinoise)	0.5	0	0,1,0,0,0,0,0,0,0	mass	0	0
+liang	liang	liang	0.050000000000000003	0	0,1,0,0,0,0,0,0,0	mass	0	0
+kan	kan	kan	3.75	0	0,1,0,0,0,0,0,0,0	mass	0	0
+momme	momme	momme	0.0037499999999999999	0	0,1,0,0,0,0,0,0,0	mass	0	0
+kin	kin	kin	0.59999999999999998	0	0,1,0,0,0,0,0,0,0	mass	0	0
+bale_cotton	balle	balle de coton (US)	217.72	0	0,1,0,0,0,0,0,0,0	mass	0	0
+arroba	@	arroba (Espagne)	11.502000000000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+arroba_br	@br	arroba (Brésil)	15	0	0,1,0,0,0,0,0,0,0	mass	0	0
+poud	pood	poud|pood	16.380500000000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+baleine	baleine	baleine bleue (masse type)	150000	0	0,1,0,0,0,0,0,0,0	mass	0	0
+elephant	éléphant	éléphant d'Afrique (masse type)	6000	0	0,1,0,0,0,0,0,0,0	mass	0	0
+eiffel_m	mTE	tour Eiffel (masse)	10100000	0	0,1,0,0,0,0,0,0,0	mass	0	0
+a380	A380	Airbus A380 (masse max.)	575000	0	0,1,0,0,0,0,0,0,0	mass	0	0
+sg	d	densité relative à l'eau|densité|specific gravity	1000	0	-3,1,0,0,0,0,0,0,0	density	0	0
+rho_air	ρair	masse volumique de l'air (niveau mer)	1.2250000000000001	0	-3,1,0,0,0,0,0,0,0	density	0	0
+ppmw	ppm(eau)	ppm massique dans l'eau (mg/L)	0.001	0	-3,1,0,0,0,0,0,0,0	density	0	0
+ppbw	ppb(eau)	ppb massique dans l'eau (µg/L)	9.9999999999999995e-7	0	-3,1,0,0,0,0,0,0,0	density	0	0
+tex	tex	tex	9.9999999999999995e-7	0	-1,1,0,0,0,0,0,0,0	lindens	1	0
+denier	den	denier|den	1.1111111111111111e-7	0	-1,1,0,0,0,0,0,0,0	lindens	0	0
+kgkm	kg/km	kilogramme par kilomètre|kg/km	0.001	0	-1,1,0,0,0,0,0,0,0	lindens	0	0
+gsm	g/m²	gramme par mètre carré|grammage|g/m²|gsm	0.001	0	-2,1,0,0,0,0,0,0,0	surfdens	0	0
+lb_bond	lb bond	livre papier bond (17×22 po, 500 f.)|lb bond	0.0037599999999999999	0	-2,1,0,0,0,0,0,0,0	surfdens	0	0
+lb_text	lb text	livre papier texte (25×38 po, 500 f.)|lb text	0.0014801	0	-2,1,0,0,0,0,0,0,0	surfdens	0	0
+lb_cover	lb cover	livre papier couverture (20×26 po, 500 f.)|lb cover	0.0027079999999999999	0	-2,1,0,0,0,0,0,0,0	surfdens	0	0
+momme_s	mm(soie)	momme (soie)	0.0043400000000000001	0	-2,1,0,0,0,0,0,0,0	surfdens	0	0
+s	s	seconde|second|sec	1	0	0,0,1,0,0,0,0,0,0	time	1	0
+min	min	minute	60	0	0,0,1,0,0,0,0,0,0	time	0	0
+h	h	heure|hour|hr	3600	0	0,0,1,0,0,0,0,0,0	time	0	0
+d	j	jour|day|jours	86400	0	0,0,1,0,0,0,0,0,0	time	0	0
+wk	sem	semaine|week	604800	0	0,0,1,0,0,0,0,0,0	time	0	0
+fortnight	quinzaine	quinzaine|fortnight	1209600	0	0,0,1,0,0,0,0,0,0	time	0	0
+mo	mois	mois (moyen)|month	2629746	0	0,0,1,0,0,0,0,0,0	time	0	0
+mo30	mois30	mois commercial (30 j)	2592000	0	0,0,1,0,0,0,0,0,0	time	0	0
+mo_syn	lunaison	lunaison|mois synodique	2551442.8999999999	0	0,0,1,0,0,0,0,0,0	time	0	0
+mo_sid	mois sid.	mois sidéral	2360591.5	0	0,0,1,0,0,0,0,0,0	time	0	0
+yr	an	année julienne|année|year|an	31557600	0	0,0,1,0,0,0,0,0,0	time	1	0
+yr365	an365	année commune|année de 365 jours	31536000	0	0,0,1,0,0,0,0,0,0	time	0	0
+yr366	an366	année bissextile	31622400	0	0,0,1,0,0,0,0,0,0	time	0	0
+yr_trop	an trop.	année tropique	31556925.190000001	0	0,0,1,0,0,0,0,0,0	time	0	0
+yr_sid	an sid.	année sidérale	31558149.539999999	0	0,0,1,0,0,0,0,0,0	time	0	0
+decade	déc.	décennie|decade	315576000	0	0,0,1,0,0,0,0,0,0	time	0	0
+lustre	lustre	lustre	157788000	0	0,0,1,0,0,0,0,0,0	time	0	0
+olympiad	olymp.	olympiade	126230400	0	0,0,1,0,0,0,0,0,0	time	0	0
+century	siècle	siècle|century	3155760000	0	0,0,1,0,0,0,0,0,0	time	0	0
+millennium	millénaire	millénaire|millennium	31557600000	0	0,0,1,0,0,0,0,0,0	time	0	0
+day_sid	j sid.	jour sidéral	86164.090500000006	0	0,0,1,0,0,0,0,0,0	time	0	0
+sol	sol	sol martien	88775.244000000006	0	0,0,1,0,0,0,0,0,0	time	0	0
+watch	quart	quart (veille)	14400	0	0,0,1,0,0,0,0,0,0	time	0	0
+ke	ke	ke (chinois)	864	0	0,0,1,0,0,0,0,0,0	time	0	0
+moment	moment	moment (médiéval)	90	0	0,0,1,0,0,0,0,0,0	time	0	0
+shake	shake	shake	1e-8	0	0,0,1,0,0,0,0,0,0	time	0	0
+tick_win	tick	tick (Windows)	9.9999999999999995e-8	0	0,0,1,0,0,0,0,0,0	time	0	0
+svedberg	S	svedberg	1e-13	0	0,0,1,0,0,0,0,0,0	time	0	0
+frame24	img24	image (24 i/s)|frame	0.041666666666666664	0	0,0,1,0,0,0,0,0,0	time	0	0
+frame25	img25	image (25 i/s)	0.040000000000000001	0	0,0,1,0,0,0,0,0,0	time	0	0
+frame30	img30	image (30 i/s)	0.033333333333333333	0	0,0,1,0,0,0,0,0,0	time	0	0
+frame60	img60	image (60 i/s)	0.016666666666666666	0	0,0,1,0,0,0,0,0,0	time	0	0
+t_atomic	ħ/Eh	unité atomique de temps	2.4188843265857e-17	0	0,0,1,0,0,0,0,0,0	time	0	0
+t_planck	tP	temps de Planck	5.3912470000000002e-44	0	0,0,1,0,0,0,0,0,0	time	0	0
+t_univ	âge univ.	âge de l'Univers	4.350846312e+17	0	0,0,1,0,0,0,0,0,0	time	0	0
+Hz	Hz	hertz|cps|cycles par seconde	1	0	0,0,-1,0,0,0,0,0,0	frequency	1	0
+rpm	rpm	tour par minute|rpm|tr/min	0.016666666666666666	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+rps	rps	tour par seconde|rps|tr/s	1	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+bpm	bpm	battement par minute|bpm	0.016666666666666666	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+cpm	cpm	cycle par minute|cpm	0.016666666666666666	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+cph	cph	cycle par heure	0.00027777777777777778	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+ppm_f	resp/min	respiration par minute	0.016666666666666666	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+hz_planck	fP	fréquence de Planck	1.8548584399861479e+43	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+rydberg_f	cR∞	fréquence de Rydberg	3289841960250800	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+fps	i/s	image par seconde	1	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+cm_inv	cm⁻¹ (c)	nombre d'onde (cm⁻¹)	29979245800	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+kn	kn	nœud|noeud|knot|kt	0.51444444444444448	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+mach	Ma	mach|nombre de Mach (niveau de la mer)	340.29399999999998	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+c	c	vitesse de la lumière|c|vitesse de la lumière dans le vide	299792458	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+v_sound20	v_son	vitesse du son (air, 20 °C)	343.19999999999999	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+v_sound_w	v_son(eau)	vitesse du son (eau douce)	1482	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+v_esc	v_lib	vitesse de libération terrestre	11186	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+v_orb	v_orb	vitesse orbitale basse (Terre)	7800	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+v_earth_orb	v⊕	vitesse orbitale de la Terre	29780	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+furlong_fn	fur/qz	furlong par quinzaine	0.00016630952380952381	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+g0	g₀	gravité standard|g|accélération normale de la pesanteur	9.8066499999999994	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+gal	Gal	gal|galilée|galileo	0.01	0	1,0,-2,0,0,0,0,0,0	accel	1	0
+g_moon	g☾	gravité lunaire	1.6200000000000001	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+g_mars	g♂	gravité martienne	3.7207599999999998	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+g_venus	g♀	gravité vénusienne	8.8699999999999992	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+g_jup	g♃	gravité de Jupiter (nuages)	24.789999999999999	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+g_sun	g☉	gravité solaire (surface)	274	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+eotvos_a	aP	accélération de Planck	5.5608160000000003e+51	0	1,0,-2,0,0,0,0,0,0	accel	0	0
+N	N	newton	1	0	1,1,-2,0,0,0,0,0,0	force	1	0
+dyn	dyn	dyne|dyn	0.000010000000000000001	0	1,1,-2,0,0,0,0,0,0	force	1	0
+kgf	kgf	kilogramme-force|kilopond|kgf|kp	9.8066499999999994	0	1,1,-2,0,0,0,0,0,0	force	0	0
+gf	gf	gramme-force|pond|gf	0.0098066500000000001	0	1,1,-2,0,0,0,0,0,0	force	0	0
+tf	tf	tonne-force|tf	9806.6499999999996	0	1,1,-2,0,0,0,0,0,0	force	0	0
+lbf	lbf	livre-force|pound-force|lbf	4.4482216152604996	0	1,1,-2,0,0,0,0,0,0	force	0	0
+ozf	ozf	once-force|ounce-force|ozf	0.27801385095378123	0	1,1,-2,0,0,0,0,0,0	force	0	0
+pdl	pdl	poundal|pdl	0.13825495437599999	0	1,1,-2,0,0,0,0,0,0	force	0	0
+kip	kip	kip|kilolivre-force	4448.2216152604997	0	1,1,-2,0,0,0,0,0,0	force	0	0
+tonf_us	tonf	tonne-force courte|short ton-force	8896.4432305209994	0	1,1,-2,0,0,0,0,0,0	force	0	0
+tonf_uk	tonf UK	tonne-force longue|long ton-force	9964.0164181830005	0	1,1,-2,0,0,0,0,0,0	force	0	0
+sn	sn	sthène|sthene	1000	0	1,1,-2,0,0,0,0,0,0	force	0	0
+Nm	N·m	newton-mètre|newton mètre	1	0	2,1,-2,0,0,0,0,0,0	torque	1	0
+kgf_m	kgf·m	kilogramme-force mètre|kgf·m|mkg	9.8066499999999994	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+kgf_cm	kgf·cm	kilogramme-force centimètre|kgf·cm	0.098066500000000001	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+gf_cm	gf·cm	gramme-force centimètre|gf·cm	0.0000980665	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+lbf_ft	lbf·ft	livre-force pied|lbf·ft|foot-pound (torque)	1.3558179483314003	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+lbf_in	lbf·in	livre-force pouce|lbf·in	0.1129848290276167	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+ozf_in	ozf·in	once-force pouce|ozf·in	0.0070615518140000003	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+dyn_cm	dyn·cm	dyne-centimètre|dyn·cm	9.9999999999999995e-8	0	2,1,-2,0,0,0,0,0,0	torque	0	0
+Ns	N·s	newton-seconde|newton seconde	1	0	1,1,-1,0,0,0,0,0,0	momentum	0	0
+lbf_s	lbf·s	livre-force seconde	4.4482216152604996	0	1,1,-1,0,0,0,0,0,0	momentum	0	0
+eV_c	eV/c	électronvolt par c	5.3442859926780003e-28	0	1,1,-1,0,0,0,0,0,0	momentum	1	0
+N_m	N/m	newton par mètre|N/m	1	0	0,1,-2,0,0,0,0,0,0	tension	1	0
+dyn_cm_t	dyn/cm	dyne par centimètre|dyn/cm	0.001	0	0,1,-2,0,0,0,0,0,0	tension	0	0
+lbf_in_t	lbf/in	livre-force par pouce|lbf/in	175.12683521	0	0,1,-2,0,0,0,0,0,0	tension	0	0
+lbf_ft_t	lbf/ft	livre-force par pied|lbf/ft	14.593902936999999	0	0,1,-2,0,0,0,0,0,0	tension	0	0
+kgf_mm	kgf/mm	kilogramme-force par millimètre|kgf/mm	9806.6499999999996	0	0,1,-2,0,0,0,0,0,0	tension	0	0
+jansky	Jy	jansky|Jy	1e-26	0	0,1,-2,0,0,0,0,0,0	tension	1	0
+Pa	Pa	pascal	1	0	-1,1,-2,0,0,0,0,0,0	pressure	1	0
+bar	bar	bar	100000	0	-1,1,-2,0,0,0,0,0,0	pressure	1	0
+atm	atm	atmosphère normale|atmosphere|atm	101325	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+at	at	atmosphère technique|kgf/cm²	98066.5	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+torr	Torr	torr|Torr	133.32236842105263	0	-1,1,-2,0,0,0,0,0,0	pressure	1	0
+mmHg	mmHg	millimètre de mercure|mmHg	133.32238741500001	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+cmHg	cmHg	centimètre de mercure|cmHg	1333.22387415	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+inHg	inHg	pouce de mercure|inHg	3386.3890000000001	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+mmH2O	mmH₂O	millimètre d'eau|mmH2O|mm d'eau	9.8066499999999994	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+cmH2O	cmH₂O	centimètre d'eau|cmH2O	98.066500000000005	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+inH2O	inH₂O	pouce d'eau|inH2O	249.08891	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+ftH2O	ftH₂O	pied d'eau|ftH2O	2989.0668999999998	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+psi	psi	livre par pouce carré|psi|lbf/in²	6894.7572931679997	0	-1,1,-2,0,0,0,0,0,0	pressure	1	0
+psf	psf	livre par pied carré|psf	47.880258980000001	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+ksi	ksi	kilolivre par pouce carré|ksi	6894757.2931679999	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+tsf	tsf	tonne courte par pied carré|tsf	95760.517999999996	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+osi	osi	once par pouce carré|osi	430.92230000000001	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+barye	Ba	barye|dyne par cm²	0.10000000000000001	0	-1,1,-2,0,0,0,0,0,0	pressure	1	0
+pieze	pz	pièze|pieze	1000	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+J	J	joule	1	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+Wh	Wh	wattheure|watt-heure|watt heure	3600	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+cal	cal	calorie (thermochimique)|calorie|calorie thermochimique	4.1840000000000002	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+Cal	Cal	grande calorie|Calorie nutritionnelle|Cal	4184	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+cal_it	cal_IT	calorie internationale (IT)|calorie IT	4.1867999999999999	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+cal_15	cal₁₅	calorie à 15 °C	4.1855000000000002	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+cal_20	cal₂₀	calorie à 20 °C	4.1818999999999997	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+cal_mean	cal_moy	calorie moyenne	4.1900199999999996	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+eV	eV	électronvolt|electronvolt|electron-volt	1.6021766339999999e-19	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+erg	erg	erg	9.9999999999999995e-8	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu	BTU	BTU (international)|british thermal unit|btu	1055.05585262	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu_th	BTU_th	BTU thermochimique	1054.3499999999999	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu_39	BTU₃₉	BTU à 39 °F	1059.6700000000001	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu_59	BTU₅₉	BTU à 59 °F	1054.8040000000001	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu_60	BTU₆₀	BTU à 60 °F	1054.6800000000001	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu_iso	BTU_ISO	BTU (ISO)	1055.056	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+mmbtu	MMBtu	million de BTU|MMBtu	1055055852.62	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+therm_us	therm	therm américain	105480400	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+therm_ec	thermEC	therm (CE)	105505585.26199999	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+quad	quad	quad	1.05505585262e+18	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+ft_lbf	ft·lbf	pied-livre force|foot-pound|ft·lbf	1.3558179483314003	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+in_lbf	in·lbf	pouce-livre force|inch-pound	0.1129848290276167	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+ft_pdl	ft·pdl	pied-poundal|foot-poundal	0.042140110093804799	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+hp_h	hp·h	cheval-vapeur anglais heure|horsepower-hour	2684519.537696172	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+ch_h	ch·h	cheval-vapeur heure|metric horsepower-hour	2647795.5	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+l_atm	L·atm	litre-atmosphère|L·atm	101.325	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+tTNT	tTNT	tonne d'équivalent TNT|tonne de TNT|ton of TNT	4184000000	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+toe	tep	tonne d'équivalent pétrole|tep|toe	41868000000	0	2,1,-2,0,0,0,0,0,0	energy	1	0
+boe	bep	baril d'équivalent pétrole|boe	6117863200	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+tce	tec	tonne d'équivalent charbon|tec|tce	29307600000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+Eh	Eh	hartree|unité atomique d'énergie	4.3597447222071e-18	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+Ry	Ry	rydberg|Ry	2.1798723611034999e-18	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+E_planck	EP	énergie de Planck	1956100000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+W	W	watt	1	0	2,1,-3,0,0,0,0,0,0	power	1	0
+hp	hp	cheval-vapeur anglais|horsepower|hp|HP	745.69987158227025	0	2,1,-3,0,0,0,0,0,0	power	0	0
+ch	ch	cheval-vapeur|cheval métrique|PS|CV|ch	735.49874999999997	0	2,1,-3,0,0,0,0,0,0	power	0	0
+hp_e	hp(él)	cheval électrique|horsepower (electrical)	746	0	2,1,-3,0,0,0,0,0,0	power	0	0
+hp_b	hp(chaud.)	cheval chaudière|boiler horsepower	9809.5	0	2,1,-3,0,0,0,0,0,0	power	0	0
+cv_fisc	CV fisc.	cheval fiscal (≈ 1 CV)	735.49874999999997	0	2,1,-3,0,0,0,0,0,0	power	0	0
+btu_h	BTU/h	BTU par heure|BTU/h|btu/h	0.29307107017222223	0	2,1,-3,0,0,0,0,0,0	power	0	0
+ton_ref	TR	tonne de réfrigération|ton of refrigeration	3516.8528420666998	0	2,1,-3,0,0,0,0,0,0	power	0	0
+cal_s	cal/s	calorie par seconde|cal/s	4.1840000000000002	0	2,1,-3,0,0,0,0,0,0	power	0	0
+kcal_h	kcal/h	kilocalorie par heure|kcal/h	1.1622222222222223	0	2,1,-3,0,0,0,0,0,0	power	0	0
+erg_s	erg/s	erg par seconde|erg/s	9.9999999999999995e-8	0	2,1,-3,0,0,0,0,0,0	power	0	0
+poncelet	p	poncelet	980.66499999999996	0	2,1,-3,0,0,0,0,0,0	power	0	0
+VA	VA	voltampère|volt-ampere|VA	1	0	2,1,-3,0,0,0,0,0,0	power	1	0
+var	var	var|voltampère réactif	1	0	2,1,-3,0,0,0,0,0,0	power	1	0
+L_sun	L☉	luminosité solaire	3.8280000000000001e+26	0	2,1,-3,0,0,0,0,0,0	power	0	0
+P_planck	PP	puissance de Planck	3.6280000000000003e+52	0	2,1,-3,0,0,0,0,0,0	power	0	0
+K	K	kelvin	1	0	0,0,0,0,1,0,0,0,0	temperature	1	0
+degC	°C	degré Celsius|celsius|centigrade|degC	1	273.15	0,0,0,0,1,0,0,0,0	temperature	0	0
+degF	°F	degré Fahrenheit|fahrenheit|degF	0.55555555555555558	255.3722222222222	0,0,0,0,1,0,0,0,0	temperature	0	0
+degR	°Ra	degré Rankine|rankine	0.55555555555555558	0	0,0,0,0,1,0,0,0,0	temperature	0	0
+degRe	°Ré	degré Réaumur|réaumur|reaumur	1.25	273.15	0,0,0,0,1,0,0,0,0	temperature	0	0
+degDe	°De	degré Delisle|delisle	-0.66666666666666663	373.15	0,0,0,0,1,0,0,0,0	temperature	0	0
+degN	°N	degré Newton|newton (température)	3.0303030303030303	273.15	0,0,0,0,1,0,0,0,0	temperature	0	0
+degRo	°Rø	degré Rømer|romer|roemer	1.9047619047619047	258.8642857142857	0,0,0,0,1,0,0,0,0	temperature	0	0
+T_planck	TP	température de Planck	1.416784e+32	0	0,0,0,0,1,0,0,0,0	temperature	0	0
+dC	Δ°C	écart en degrés Celsius|delta celsius	1	0	0,0,0,0,1,0,0,0,0	tempdiff	0	0
+dF	Δ°F	écart en degrés Fahrenheit|delta fahrenheit	0.55555555555555558	0	0,0,0,0,1,0,0,0,0	tempdiff	0	0
+dRe	Δ°Ré	écart en degrés Réaumur	1.25	0	0,0,0,0,1,0,0,0,0	tempdiff	0	0
+dRo	Δ°Rø	écart en degrés Rømer	1.9047619047619047	0	0,0,0,0,1,0,0,0,0	tempdiff	0	0
+Pas	Pa·s	pascal-seconde|pascal seconde|Pa·s	1	0	-1,1,-1,0,0,0,0,0,0	viscosity	1	0
+poise	P	poise	0.10000000000000001	0	-1,1,-1,0,0,0,0,0,0	viscosity	1	0
+reyn	reyn	reyn	6894.7572931679997	0	-1,1,-1,0,0,0,0,0,0	viscosity	0	0
+slug_fts	slug/(ft·s)	slug par pied-seconde	47.880258980000001	0	-1,1,-1,0,0,0,0,0,0	viscosity	0	0
+pl	Pl	poiseuille|Pl	1	0	-1,1,-1,0,0,0,0,0,0	viscosity	0	0
+stokes	St	stokes|St	0.0001	0	2,0,-1,0,0,0,0,0,0	kinvisc	1	0
+gpm	gpm	gallon par minute|gpm|GPM	0.000063090196400000003	0	3,0,-1,0,0,0,0,0,0	volflow	0	0
+cfm	cfm	pied cube par minute|cfm|CFM	0.00047194744319999999	0	3,0,-1,0,0,0,0,0,0	volflow	0	0
+cusec	cusec	cusec|pied cube par seconde	0.028316846592000001	0	3,0,-1,0,0,0,0,0,0	volflow	0	0
+bpd	bpd	baril par jour|bpd|barrel per day	0.0000018401307283333336	0	3,0,-1,0,0,0,0,0,0	volflow	0	0
+mgd	MGD	million de gallons par jour|MGD	0.043812636388888895	0	3,0,-1,0,0,0,0,0,0	volflow	0	0
+sverdrup	Sverdrup	sverdrup|Sv (océan)	1000000	0	3,0,-1,0,0,0,0,0,0	volflow	0	0
+tph	t/h	tonne par heure|t/h	0.27777777777777779	0	0,1,-1,0,0,0,0,0,0	massflow	0	0
+tpd	t/j	tonne par jour|t/j	0.011574074074074073	0	0,1,-1,0,0,0,0,0,0	massflow	0	0
+tpy	t/an	tonne par an|t/an	0.000031688087814028949	0	0,1,-1,0,0,0,0,0,0	massflow	0	0
+pph	lb/h	livre par heure|lb/h	0.00012599788055555556	0	0,1,-1,0,0,0,0,0,0	massflow	0	0
+kmL	km/L	kilomètre par litre|km/L	1000000	0	-2,0,0,0,0,0,0,0,0	fuel	0	0
+mpg_us	mpg	mile par gallon US|mpg	425143.70743027201	0	-2,0,0,0,0,0,0,0,0	fuel	0	0
+mpg_uk	mpg(UK)	mile par gallon impérial|mpg UK	354006.18993464712	0	-2,0,0,0,0,0,0,0,0	fuel	0	0
+kmgal	km/gal	kilomètre par gallon US	264172.05235814839	0	-2,0,0,0,0,0,0,0,0	fuel	0	0
+A	A	ampère|ampere|amp	1	0	0,0,0,1,0,0,0,0,0	current	1	0
+abA	abA	abampère|biot|Bi	10	0	0,0,0,1,0,0,0,0,0	current	0	0
+statA	statA	statampère|statampere	3.3356409519799998e-1	0	0,0,0,1,0,0,0,0,0	current	0	0
+At	At	ampère-tour|ampere-turn	1	0	0,0,0,1,0,0,0,0,0	current	0	0
+Gb	Gb	gilbert|Gb	0.79577471545947676	0	0,0,0,1,0,0,0,0,0	current	0	0
+C	C	coulomb	1	0	0,0,1,1,0,0,0,0,0	charge	1	0
+Ah	Ah	ampère-heure|ampere-hour|Ah	3600	0	0,0,1,1,0,0,0,0,0	charge	1	0
+e	e	charge élémentaire|e	1.6021766339999999e-19	0	0,0,1,1,0,0,0,0,0	charge	0	0
+faraday	Fd	faraday|constante de Faraday	96485.332120000006	0	0,0,1,1,0,0,0,0,0	charge	0	0
+abC	abC	abcoulomb	10	0	0,0,1,1,0,0,0,0,0	charge	0	0
+statC	Fr	statcoulomb|franklin|Fr	3.3356409519799998e-1	0	0,0,1,1,0,0,0,0,0	charge	0	0
+V	V	volt	1	0	2,1,-3,-1,0,0,0,0,0	voltage	1	0
+abV	abV	abvolt	1e-8	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+statV	statV	statvolt	299.79245800000001	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+ohm	Ω	ohm|Ω	1	0	2,1,-3,-2,0,0,0,0,0	resistance	1	0
+abohm	abΩ	abohm	1.0000000000000001e-9	0	2,1,-3,-2,0,0,0,0,0	resistance	0	0
+statohm	statΩ	statohm	898755179230	0	2,1,-3,-2,0,0,0,0,0	resistance	0	0
+R_K	R_K	constante de von Klitzing	25812.80745	0	2,1,-3,-2,0,0,0,0,0	resistance	0	0
+Z0	Z₀	impédance du vide	376.73031366800001	0	2,1,-3,-2,0,0,0,0,0	resistance	0	0
+S	S	siemens|mho|℧	1	0	-2,-1,3,2,0,0,0,0,0	conductance	1	0
+abS	abS	absiemens	1000000000	0	-2,-1,3,2,0,0,0,0,0	conductance	0	0
+statS	statS	statsiemens	1.1126500560499999e-12	0	-2,-1,3,2,0,0,0,0,0	conductance	0	0
+G0	G₀	quantum de conductance	0.000077480917290000004	0	-2,-1,3,2,0,0,0,0,0	conductance	0	0
+farad	F	farad	1	0	-2,-1,4,2,0,0,0,0,0	capacitance	1	0
+abF	abF	abfarad	1000000000	0	-2,-1,4,2,0,0,0,0,0	capacitance	0	0
+statF	statF	statfarad|centimètre (capacité CGS)	1.1126500560499999e-12	0	-2,-1,4,2,0,0,0,0,0	capacitance	0	0
+jar	jar	jarre (capacité)|jar	1.1126500000000001e-9	0	-2,-1,4,2,0,0,0,0,0	capacitance	0	0
+henry	H	henry	1	0	2,1,-2,-2,0,0,0,0,0	inductance	1	0
+abH	abH	abhenry	1.0000000000000001e-9	0	2,1,-2,-2,0,0,0,0,0	inductance	0	0
+statH	statH	stathenry	898755179230	0	2,1,-2,-2,0,0,0,0,0	inductance	0	0
+ohm_mm2_m	Ω·mm²/m	ohm millimètre carré par mètre|Ω·mm²/m	9.9999999999999995e-7	0	3,1,-3,-2,0,0,0,0,0	resistivity	0	0
+cmil_ft	Ω·cmil/ft	ohm circular mil par pied	1.6624261e-9	0	3,1,-3,-2,0,0,0,0,0	resistivity	0	0
+iacs	%IACS	% IACS (cuivre recuit)|IACS	580000	0	-3,-1,3,2,0,0,0,0,0	conductivity	0	0
+statV_cm	statV/cm	statvolt par centimètre	29979.245800000001	0	1,1,-3,-1,0,0,0,0,0	efield	0	0
+Wb	Wb	weber	1	0	2,1,-2,-1,0,0,0,0,0	mflux	1	0
+Mx	Mx	maxwell|ligne magnétique	1e-8	0	2,1,-2,-1,0,0,0,0,0	mflux	1	0
+phi0	Φ₀	quantum de flux magnétique	2.0678338480000002e-15	0	2,1,-2,-1,0,0,0,0,0	mflux	0	0
+T	T	tesla	1	0	0,1,-2,-1,0,0,0,0,0	bfield	1	0
+Gs	G	gauss|G	0.0001	0	0,1,-2,-1,0,0,0,0,0	bfield	1	0
+gamma	γ	gamma (magnétisme)	1.0000000000000001e-9	0	0,1,-2,-1,0,0,0,0,0	bfield	0	0
+B_earth	B⊕	champ magnétique terrestre (moyen)	0.000050000000000000002	0	0,1,-2,-1,0,0,0,0,0	bfield	0	0
+Oe	Oe	œrsted|oersted|Oe	79.577471545947674	0	-1,0,0,1,0,0,0,0,0	hfield	1	0
+cd	cd	candela	1	0	0,0,0,0,0,0,1,0,0	luminous	1	0
+bougie	bd	bougie décimale|bougie	1.02	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+hefner	HK	bougie Hefner|Hefnerkerze	0.90300000000000002	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+carcel	carcel	carcel	9.7400000000000002	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+lm	lm	lumen	1	0	0,0,0,0,0,0,1,2,0	lflux	1	0
+lx	lx	lux	1	0	-2,0,0,0,0,0,1,2,0	illum	1	0
+fc	fc	bougie-pied|footcandle|fc	10.763910416709722	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+phot	ph	phot|ph	10000	0	-2,0,0,0,0,0,1,2,0	illum	1	0
+nox	nx	nox	0.001	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+nit	nit	nit|nt	1	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+stilb	sb	stilb|sb	10000	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+apostilb	asb	apostilb|asb	0.31830988618379069	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+lambert	La	lambert|La	3183.098861837907	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+footlambert	fL	foot-lambert|fL	3.4262590996353905	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+skot	skot	skot	0.0003183098861837907	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+bril	bril	bril	3.1830988618379068e-8	0	-2,0,0,0,0,0,1,0,0	luminance	0	0
+solar_const	S₀	constante solaire	1361	0	0,1,-3,0,0,0,0,0,0	irradiance	0	0
+sun_peak	1 sun	ensoleillement standard (1 sun)	1000	0	0,1,-3,0,0,0,0,0,0	irradiance	0	0
+langley_min	Ly/min	langley par minute|Ly/min	697.79999999999995	0	0,1,-3,0,0,0,0,0,0	irradiance	0	0
+J_kg	J/kg	joule par kilogramme|J/kg	1	0	2,0,-2,0,0,0,0,0,0	specenergy	1	0
+cal_g	cal/g	calorie par gramme|cal/g	4184	0	2,0,-2,0,0,0,0,0,0	specenergy	0	0
+kcal_kg	kcal/kg	kilocalorie par kilogramme|kcal/kg	4184	0	2,0,-2,0,0,0,0,0,0	specenergy	0	0
+btu_lb	BTU/lb	BTU par livre|BTU/lb	2326	0	2,0,-2,0,0,0,0,0,0	specenergy	0	0
+Wh_kg	Wh/kg	wattheure par kilogramme|Wh/kg	3600	0	2,0,-2,0,0,0,0,0,0	specenergy	0	0
+kWh_kg	kWh/kg	kilowattheure par kilogramme|kWh/kg	3600000	0	2,0,-2,0,0,0,0,0,0	specenergy	0	0
+c2	c²	c² (énergie de masse)	8987551787368176	0	2,0,-2,0,0,0,0,0,0	specenergy	0	0
+eV_u	eV/u	électronvolt par unité de masse atomique	96485332.15665327	0	2,0,-2,0,0,0,0,0,0	specenergy	1	0
+kB	k_B	constante de Boltzmann|k_B	1.3806490000000001e-23	0	2,1,-2,0,-1,0,0,0,0	heatcap	0	0
+eV_K	eV/K	électronvolt par kelvin	1.6021766339999999e-19	0	2,1,-2,0,-1,0,0,0,0	heatcap	0	0
+btu_R	BTU/°R	BTU par degré Rankine	1899.1005347159999	0	2,1,-2,0,-1,0,0,0,0	heatcap	0	0
+J_kgK	J/(kg·K)	joule par kilogramme-kelvin|J/(kg·K)	1	0	2,0,-2,0,-1,0,0,0,0	specheat	1	0
+cal_gC	cal/(g·°C)	calorie par gramme et par °C|cal/(g·°C)	4184	0	2,0,-2,0,-1,0,0,0,0	specheat	0	0
+btu_lbF	BTU/(lb·°F)	BTU par livre et par °F|BTU/(lb·°F)	4186.8000000000002	0	2,0,-2,0,-1,0,0,0,0	specheat	0	0
+Wh_kgK	Wh/(kg·K)	wattheure par kilogramme-kelvin	3600	0	2,0,-2,0,-1,0,0,0,0	specheat	0	0
+W_mK	W/(m·K)	watt par mètre-kelvin|W/(m·K)	1	0	1,1,-3,0,-1,0,0,0,0	thermcond	1	0
+btu_in	BTU·in/(h·ft²·°F)	BTU·pouce par heure, pied carré et °F|BTU·in/(h·ft²·°F)	0.14422788886428256	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+btu_ft	BTU/(h·ft·°F)	BTU par heure, pied et °F|BTU/(h·ft·°F)	1.730734666371391	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+cal_scm	cal/(s·cm·°C)	calorie par seconde, cm et °C|cal/(s·cm·°C)	418.40000000000003	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+kcal_hm	kcal/(h·m·°C)	kilocalorie par heure, mètre et °C	1.1622222222222223	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+RSI	RSI	RSI|résistance thermique SI|m²·K/W	1	0	0,-1,3,0,1,0,0,0,0	rvalue	0	0
+Rus	R-US	valeur R américaine|R-value (US)|R-US	0.17611018368230585	0	0,-1,3,0,1,0,0,0,0	rvalue	0	0
+clo	clo	clo|vêtement	0.155	0	0,-1,3,0,1,0,0,0,0	rvalue	0	0
+tog	tog	tog	0.10000000000000001	0	0,-1,3,0,1,0,0,0,0	rvalue	0	0
+U_si	W/(m²·K)	watt par mètre carré et kelvin|W/(m²·K)	1	0	0,1,-3,0,-1,0,0,0,0	uvalue	0	0
+U_us	BTU/(h·ft²·°F)	BTU/(h·ft²·°F)|U américain	5.6782633411134871	0	0,1,-3,0,-1,0,0,0,0	uvalue	0	0
+Bq	Bq	becquerel	1	0	0,0,-1,0,0,0,0,0,0	activity	1	0
+Ci	Ci	curie	37000000000	0	0,0,-1,0,0,0,0,0,0	activity	1	0
+Rd	Rd	rutherford|Rd	1000000	0	0,0,-1,0,0,0,0,0,0	activity	0	0
+dpm	dpm	désintégration par minute|dpm	0.016666666666666666	0	0,0,-1,0,0,0,0,0,0	activity	0	0
+dps	dps	désintégration par seconde|dps	1	0	0,0,-1,0,0,0,0,0,0	activity	0	0
+Gy	Gy	gray	1	0	2,0,-2,0,0,0,0,0,0	absdose	1	0
+rad_dose	rd	rad (dose)	0.01	0	2,0,-2,0,0,0,0,0,0	absdose	1	0
+erg_g	erg/g	erg par gramme|erg/g	0.0001	0	2,0,-2,0,0,0,0,0,0	absdose	0	0
+Sv	Sv	sievert	1	0	2,0,-2,0,0,0,0,0,0	doseeq	1	0
+rem	rem	rem|röntgen equivalent man	0.01	0	2,0,-2,0,0,0,0,0,0	doseeq	1	0
+BED	BED	dose équivalente banane|banana equivalent dose	9.9999999999999995e-8	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+flight_pc	vol PNY	vol Paris–New York (dose moyenne)	0.000050000000000000002	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+annual_nat	naturelle/an	irradiation naturelle annuelle moyenne (France)	0.0028999999999999998	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+roentgen	R	röntgen|roentgen	0.00025799999999999998	0	0,-1,1,1,0,0,0,0,0	exposure	1	0
+mol	mol	mole|mol	1	0	0,0,0,0,0,1,0,0,0	amount	1	0
+lbmol	lbmol	livre-mole|lb-mol|pound-mole	453.59237000000002	0	0,0,0,0,0,1,0,0,0	amount	0	0
+entity	ent.	entité élémentaire|particule	1.6605390671738466e-24	0	0,0,0,0,0,1,0,0,0	amount	0	0
+dozen_mol	dz mol	douzaine de moles	12	0	0,0,0,0,0,1,0,0,0	amount	0	0
+Mmol	M	molaire|mol par litre|M	1000	0	-3,0,0,0,0,1,0,0,0	molarity	1	0
+kat	kat	katal|kat	1	0	0,0,-1,0,0,1,0,0,0	catalytic	1	0
+enzU	U	unité enzymatique|U (enzyme)	1.6666666666666667e-8	0	0,0,-1,0,0,1,0,0,0	catalytic	1	0
+bit	bit	bit|binary digit|shannon	1	0	0,0,0,0,0,0,0,0,1	info	1	1
+octet	o	octet	8	0	0,0,0,0,0,0,0,0,1	info	1	1
+byte	B	byte|octet (anglais)	8	0	0,0,0,0,0,0,0,0,1	info	1	1
+nibble	nibble	quartet|nibble	4	0	0,0,0,0,0,0,0,0,1	info	0	0
+word16	word	mot de 16 bits|word	16	0	0,0,0,0,0,0,0,0,1	info	0	0
+dword	dword	double mot de 32 bits|dword	32	0	0,0,0,0,0,0,0,0,1	info	0	0
+qword	qword	mot de 64 bits|qword	64	0	0,0,0,0,0,0,0,0,1	info	0	0
+nat	nat	nat|unité naturelle	1.4426950408889634	0	0,0,0,0,0,0,0,0,1	info	0	0
+trit	trit	trit	1.5849625007211561	0	0,0,0,0,0,0,0,0,1	info	0	0
+hartley	Hart	hartley|ban|dit	3.3219280948873622	0	0,0,0,0,0,0,0,0,1	info	0	0
+sector512	sect512	secteur de disque (512 o)	4096	0	0,0,0,0,0,0,0,0,1	info	0	0
+sector4k	sect4K	secteur avancé (4 Kio)	32768	0	0,0,0,0,0,0,0,0,1	info	0	0
+floppy	disquette	disquette 3,5″ HD (1,44 Mo)	11796480	0	0,0,0,0,0,0,0,0,1	info	0	0
+cdrom	CD	CD-ROM (700 Mio)	5872025600	0	0,0,0,0,0,0,0,0,1	info	0	0
+dvd	DVD	DVD simple couche (4,7 Go)	37600000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+bluray	Blu-ray	Blu-ray simple couche (25 Go)	200000000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+tweet	tweet	tweet (280 caractères, UTF-8 ≈ 1 o/car.)	2240	0	0,0,0,0,0,0,0,0,1	info	0	0
+bps	bit/s	bit par seconde|bps|bit/s	1	0	0,0,-1,0,0,0,0,0,1	datarate	1	0
+Bps	o/s	octet par seconde|Bps|o/s	8	0	0,0,-1,0,0,0,0,0,1	datarate	1	0
+baud	Bd	baud|Bd	1	0	0,0,-1,0,0,0,0,0,1	datarate	1	0
+eth10	10BASE-T	Ethernet 10BASE-T	10000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+eth100	100BASE-TX	Fast Ethernet	100000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+eth1g	1000BASE-T	Gigabit Ethernet	1000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+eth10g	10GbE	10 Gigabit Ethernet	10000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+usb2	USB 2.0	USB 2.0 High-Speed	480000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+usb3	USB 3.0	USB 3.2 Gen 1	5000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+usb32g2	USB 3.1	USB 3.2 Gen 2	10000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+usb4	USB4	USB4 / Thunderbolt 3	40000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+sata3	SATA III	SATA III	6000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+t1	T1	ligne T1	1544000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+e1	E1	ligne E1	2048000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+oc3	OC-3	SONET OC-3	155520000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+oc12	OC-12	SONET OC-12	622080000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+oc48	OC-48	SONET OC-48	2488320000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+oc192	OC-192	SONET OC-192	9953280000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+one	1	unité (nombre pur)|un|1	1	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+pct	%	pour cent|pourcent|pourcentage|percent	0.01	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+permille	‰	pour mille|permille	0.001	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+pcm	pcm	pour cent mille|pcm	0.000010000000000000001	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+bp_fin	pb	point de base|basis point|bp	0.0001	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+ppm	ppm	partie par million|ppm	9.9999999999999995e-7	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+ppb	ppb	partie par milliard|ppb	1.0000000000000001e-9	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+ppt	ppt	partie par billion|ppt	9.9999999999999998e-13	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+ppq	ppq	partie par billiard|ppq	1.0000000000000001e-15	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+pair	paire	paire	2	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+dizaine	dizaine	dizaine	10	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+douzaine	douzaine	douzaine|dozen	12	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+quinzaine_n	quinzaine#	quinzaine (nombre)	15	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+vingtaine	vingtaine	vingtaine|score	20	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+grosse	grosse	grosse|gross	144	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+centaine	centaine	centaine|hundred	100	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+mille_n	millier	millier|thousand	1000	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+million_n	million	million	1000000	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+milliard_n	milliard	milliard|billion (US)	1000000000	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+billion_n	billion	billion (échelle longue)|trillion (US)	1000000000000	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+billiard_n	billiard	billiard|quadrillion (US)	1000000000000000	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+trillion_n	trillion	trillion (échelle longue)	1e+18	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+googol	googol	googol	1e+100	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+ream	rame	rame de papier|ream	500	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+quire	main	main de papier|quire	25	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+avogadro_n	N_A	nombre d'Avogadro	6.0221407599999999e+23	0	0,0,0,0,0,0,0,0,0	ratio	0	0
+nmi_adm	nmi (UK)	mille marin britannique|admiralty mile	1853.184	0	1,0,0,0,0,0,0,0,0	length	0	0
+mil_se	mil	mil suédois|swedish mile	10000	0	1,0,0,0,0,0,0,0,0	length	0	0
+marathon	marathon	marathon	42195	0	1,0,0,0,0,0,0,0,0	length	0	0
+semi_marathon	½ marathon	semi-marathon|half marathon	21097.5	0	1,0,0,0,0,0,0,0,0	length	0	0
+track_lap	tour	tour de piste|stadium lap	400	0	1,0,0,0,0,0,0,0,0	length	0	0
+digit_a	digit	doigt (ancien)|digit	0.019050000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+palm_a	palm	palme|palm	0.076200000000000004	0	1,0,0,0,0,0,0,0,0	length	0	0
+pace_mil	pace	pas militaire|military pace	0.76200000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+pace_geo	pas géo.	pas géométrique|geometric pace	1.524	0	1,0,0,0,0,0,0,0,0	length	0	0
+cubit_royal	coudée r.	coudée royale égyptienne|royal cubit	0.52400000000000002	0	1,0,0,0,0,0,0,0,0	length	0	0
+uinch	µin	micropouce|microinch	2.5399999999999999e-8	0	1,0,0,0,0,0,0,0,0	length	0	0
+compton_red	ƛ_C	longueur de Compton réduite (électron)|reduced compton wavelength	3.8615926795999998e-13	0	1,0,0,0,0,0,0,0,0	length	0	0
+light_ns	ns-lumière	nanoseconde-lumière|light-nanosecond	0.29979245799999998	0	1,0,0,0,0,0,0,0,0	length	0	0
+light_us	µs-lumière	microseconde-lumière|light-microsecond	299.79245800000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+earth_circ	tour Terre	tour de la Terre (équateur)|earth circumference	40075016.685999997	0	1,0,0,0,0,0,0,0,0	length	0	0
+earth_moon	Terre–Lune	distance Terre–Lune moyenne|earth-moon distance	384399000	0	1,0,0,0,0,0,0,0,0	length	0	0
+sky_ft	pied géom.	pied de géomètre français|french surveyor foot	0.3248394	0	1,0,0,0,0,0,0,0,0	length	0	0
+skein_ft	ch (US)	chaîne de géomètre (Gunter, pieds US)|survey chain us	20.116840233680467	0	1,0,0,0,0,0,0,0,0	length	0	0
+fingerbreadth	doigt	travers de doigt|fingerbreadth	0.019050000000000001	0	1,0,0,0,0,0,0,0,0	length	0	0
+hand_cm	empan	empan (main)|handspan	0.2286	0	1,0,0,0,0,0,0,0,0	length	0	0
+yard_survey	yd (US)	yard d'arpentage US|survey yard	0.9144018288036575	0	1,0,0,0,0,0,0,0,0	length	0	0
+inch_survey	in (US)	pouce d'arpentage US|survey inch	0.0254000508001016	0	1,0,0,0,0,0,0,0,0	length	0	0
+em_typo	em	cadratin (12 pt)|em	0.0042333333333333329	0	1,0,0,0,0,0,0,0,0	length	0	0
+agate	agate	agate (typographie)|agate line	0.0018142857142857142	0	1,0,0,0,0,0,0,0,0	length	0	0
+bohr_diam	Ø H	diamètre de l'atome d'hydrogène|hydrogen diameter	1.058e-10	0	1,0,0,0,0,0,0,0,0	length	0	0
+proton_r	r_p	rayon du proton|proton radius	8.4140000000000002e-16	0	1,0,0,0,0,0,0,0,0	length	0	0
+hair_w	cheveu	épaisseur d'un cheveu|hair width	0.000069999999999999994	0	1,0,0,0,0,0,0,0,0	length	0	0
+mt_everest	Everest	hauteur de l'Everest|mount everest	8848.8600000000006	0	1,0,0,0,0,0,0,0,0	length	0	0
+burj	Burj Khalifa	hauteur du Burj Khalifa|burj khalifa	828	0	1,0,0,0,0,0,0,0,0	length	0	0
+tour_eiffel_t	Tour Eiffel	hauteur de la tour Eiffel (antennes)|eiffel tower height	330	0	1,0,0,0,0,0,0,0,0	length	0	0
+statue_liberty	Statue Liberté	hauteur de la statue de la Liberté|statue of liberty	46.049999999999997	0	1,0,0,0,0,0,0,0,0	length	0	0
+iss_alt	ISS (alt.)	altitude de l'ISS|iss altitude	408000	0	1,0,0,0,0,0,0,0,0	length	0	0
+karman	Kármán	ligne de Kármán|karman line	100000	0	1,0,0,0,0,0,0,0,0	length	0	0
+mariana	Mariannes	fosse des Mariannes (profondeur)|challenger deep	10935	0	1,0,0,0,0,0,0,0,0	length	0	0
+a0	A0	format A0	0.99994899999999998	0	2,0,0,0,0,0,0,0,0	area	0	0
+a1	A1	format A1	0.49955399999999994	0	2,0,0,0,0,0,0,0,0	area	0	0
+a2	A2	format A2	0.24947999999999998	0	2,0,0,0,0,0,0,0,0	area	0	0
+a3	A3	format A3	0.12473999999999999	0	2,0,0,0,0,0,0,0,0	area	0	0
+a4	A4	format A4|feuille A4	0.062369999999999995	0	2,0,0,0,0,0,0,0,0	area	0	0
+a5	A5	format A5	0.031079999999999997	0	2,0,0,0,0,0,0,0,0	area	0	0
+a6	A6	format A6	0.015539999999999998	0	2,0,0,0,0,0,0,0,0	area	0	0
+a7	A7	format A7	0.0077699999999999991	0	2,0,0,0,0,0,0,0,0	area	0	0
+b4	B4	format B4 (ISO)	0.088249999999999995	0	2,0,0,0,0,0,0,0,0	area	0	0
+b5	B5	format B5 (ISO)	0.043999999999999997	0	2,0,0,0,0,0,0,0,0	area	0	0
+letter	Letter	format Letter (US)|us letter	0.060322460000000001	0	2,0,0,0,0,0,0,0,0	area	0	0
+legal	Legal	format Legal (US)	0.076774040000000016	0	2,0,0,0,0,0,0,0,0	area	0	0
+tabloid	Tabloid	format Tabloid|ledger	0.12064492	0	2,0,0,0,0,0,0,0,0	area	0	0
+card_bank	carte CB	carte bancaire (ID-1)|credit card	0.0046206879999999995	0	2,0,0,0,0,0,0,0,0	area	0	0
+stamp	timbre	timbre-poste (standard)|postage stamp	0.00053899999999999998	0	2,0,0,0,0,0,0,0,0	area	0	0
+football_pitch	terrain foot	terrain de football|football pitch	7140	0	2,0,0,0,0,0,0,0,0	area	0	0
+basket_court	terrain basket	terrain de basket (FIBA)|basketball court	420	0	2,0,0,0,0,0,0,0,0	area	0	0
+pool_olympic_a	bassin 50 m	surface d'un bassin olympique|olympic pool area	1250	0	2,0,0,0,0,0,0,0,0	area	0	0
+feddan	feddan	feddan	4200.8299999999999	0	2,0,0,0,0,0,0,0,0	area	0	0
+rai	rai	rai (Thaïlande)	1600	0	2,0,0,0,0,0,0,0,0	area	0	0
+pyeong	pyeong	pyeong (Corée)	3.3057851239669422	0	2,0,0,0,0,0,0,0,0	area	0	0
+stremma	stremma	stremma (Grèce)	1000	0	2,0,0,0,0,0,0,0,0	area	0	0
+circ_inch	circ in	pouce circulaire|circular inch	0.00050670747909749769	0	2,0,0,0,0,0,0,0,0	area	0	0
+planck_area	lP²	aire de Planck|planck area	2.612e-70	0	2,0,0,0,0,0,0,0,0	area	0	0
+monaco	Monaco	superficie de Monaco	2020000	0	2,0,0,0,0,0,0,0,0	area	0	0
+vatican	Vatican	superficie du Vatican	440000	0	2,0,0,0,0,0,0,0,0	area	0	0
+luxembourg	Luxembourg	superficie du Luxembourg	2586400000	0	2,0,0,0,0,0,0,0,0	area	0	0
+corse	Corse	superficie de la Corse	8680000000	0	2,0,0,0,0,0,0,0,0	area	0	0
+wales	Galles	superficie du pays de Galles	20779000000	0	2,0,0,0,0,0,0,0,0	area	0	0
+texas	Texas	superficie du Texas	695662000000	0	2,0,0,0,0,0,0,0,0	area	0	0
+pinch_us	pinch	pincée (US)|pinch	3.0805759960937498e-7	0	3,0,0,0,0,0,0,0,0	volume	0	0
+smidgen	smidgen	soupçon|smidgen	1.5402879980468749e-7	0	3,0,0,0,0,0,0,0,0	volume	0	0
+teacup_us	teacup	tasse à thé (US)|teacup	0.00017744117737500002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+demi_biere	demi	demi (bière)	0.00025000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+pot_lyon	pot	pot lyonnais	0.00046000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+firkin	firkin	firkin	0.040914810000000003	0	3,0,0,0,0,0,0,0,0	volume	0	0
+kilderkin	kilderkin	kilderkin	0.081829620000000006	0	3,0,0,0,0,0,0,0,0	volume	0	0
+butt	butt	butt|pipe	0.47696188478400003	0	3,0,0,0,0,0,0,0,0	volume	0	0
+puncheon	puncheon	puncheon	0.31797458985600002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tierce	tierce	tierce	0.15898729492800001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tun	tun	tun	0.95392376956800007	0	3,0,0,0,0,0,0,0,0	volume	0	0
+rundlet	rundlet	rundlet	0.068137412112000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+register_ton	RT	tonneau de jauge|register ton	2.8316846592	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cran	cran	cran (harengs)	0.17047837499999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+fathom3	fath³	brasse cube|cubic fathom	6.1164388638720002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+tbsp_au	tbsp (AU)	cuillère à soupe australienne	0.000020000000000000002	0	3,0,0,0,0,0,0,0,0	volume	0	0
+cup_jp	tasse JP	tasse japonaise	0.00020000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+go_jp	gō	gō (Japon)	0.00018039099999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+sho_jp	shō	shō (Japon)	0.0018039099999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+to_jp	to	to (Japon)	0.018039099999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+koku_jp	koku	koku (Japon)	0.180391	0	3,0,0,0,0,0,0,0,0	volume	0	0
+sugar_cube	sucre	morceau de sucre (volume)|sugar cube	0.0000034000000000000001	0	3,0,0,0,0,0,0,0,0	volume	0	0
+ice_cube	glaçon	glaçon standard|ice cube	0.000015999999999999999	0	3,0,0,0,0,0,0,0,0	volume	0	0
+pool_home	piscine 48 m³	piscine familiale (8 × 4 × 1,5 m)	48	0	3,0,0,0,0,0,0,0,0	volume	0	0
+earth_vol	V_Terre	volume de la Terre|earth volume	1.0832099999999999e+21	0	3,0,0,0,0,0,0,0,0	volume	0	0
+sun_vol	V_Soleil	volume du Soleil|sun volume	1.4120000000000001e+27	0	3,0,0,0,0,0,0,0,0	volume	0	0
+ocean_vol	V_océans	volume des océans|ocean volume	1.335e+18	0	3,0,0,0,0,0,0,0,0	volume	0	0
+brad	brad	angle binaire (brad)|binary radian	0.024543692606170259	0	0,0,0,0,0,0,0,1,0	angle	0	0
+hexacontade	hexa	hexacontade	0.10471975511965977	0	0,0,0,0,0,0,0,1,0	angle	0	0
+pechus	pechus	pechus (astronomie)	0.043633231299858237	0	0,0,0,0,0,0,0,1,0	angle	0	0
+arcmin_s	‴	minute d'angle sexagésimale (seconde)|arc second tierce	8.0802280184922666e-8	0	0,0,0,0,0,0,0,1,0	angle	0	0
+clock_min	min (horloge)	minute d'horloge (angle)|clock minute	0.10471975511965977	0	0,0,0,0,0,0,0,1,0	angle	0	0
+clock_h	h (horloge)	heure d'horloge (angle)|clock hour	0.52359877559829882	0	0,0,0,0,0,0,0,1,0	angle	0	0
+right_angle	angle droit	angle droit|right angle	1.5707963267948966	0	0,0,0,0,0,0,0,1,0	angle	0	0
+straight_angle	angle plat	angle plat|straight angle	3.1415926535897931	0	0,0,0,0,0,0,0,1,0	angle	0	0
+full_angle	angle plein	angle plein|full angle	6.2831853071795862	0	0,0,0,0,0,0,0,1,0	angle	0	0
+m_chandra	M_Ch	limite de Chandrasekhar|chandrasekhar limit	2.7838579999999997e+3	0	0,1,0,0,0,0,0,0,0	mass	0	0
+slinch	slinch	slinch|snail	175.126836	0	0,1,0,0,0,0,0,0,0	mass	0	0
+hyl	hyl	hyl|mug|tme	9.8066499999999994	0	0,1,0,0,0,0,0,0,0	mass	0	0
+catty	catty	catty|picul-catty|jin malais	0.60478900000000002	0	0,1,0,0,0,0,0,0,0	mass	0	0
+picul	picul	picul	60.478900000000003	0	0,1,0,0,0,0,0,0,0	mass	0	0
+tael	tael	tael|liang malais	0.037799312500000001	0	0,1,0,0,0,0,0,0,0	mass	0	0
+okka	okka	oka|okka	1.2827999999999999	0	0,1,0,0,0,0,0,0,0	mass	0	0
+pound_kip	kip m	kip (masse)|kilopound	453.59237000000002	0	0,1,0,0,0,0,0,0,0	mass	0	0
+mass_banana	banane	banane moyenne|banana	0.12	0	0,1,0,0,0,0,0,0,0	mass	0	0
+mass_baguette	baguette	baguette de pain|baguette	0.25	0	0,1,0,0,0,0,0,0,0	mass	0	0
+mass_egg	œuf	œuf (calibre M)|egg	0.058000000000000003	0	0,1,0,0,0,0,0,0,0	mass	0	0
+mass_ai	A320	avion de ligne (A320, à vide)|airliner	42600	0	0,1,0,0,0,0,0,0,0	mass	0	0
+blue_whale	baleine bleue	baleine bleue|blue whale	150000	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_ceres	M_Cérès	masse de Cérès|ceres	9.38e+20	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_mars	M_Mars	masse de Mars|mars	6.4171000000000003e+23	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_venus	M_Vénus	masse de Vénus|venus	4.8675000000000003e+24	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_saturn	M_Saturne	masse de Saturne|saturn	5.6834000000000003e+26	0	0,1,0,0,0,0,0,0,0	mass	0	0
+m_mercury	M_Mercure	masse de Mercure|mercury	3.3011000000000001e+23	0	0,1,0,0,0,0,0,0,0	mass	0	0
+trimestre	trim.	trimestre|quarter	7889400	0	0,0,1,0,0,0,0,0,0	time	0	0
+semestre	sem.	semestre|half-year	15778800	0	0,0,1,0,0,0,0,0,0	time	0	0
+maya_kin	kin (maya)	kin maya|mayan kin	86400	0	0,0,1,0,0,0,0,0,0	time	0	0
+maya_uinal	uinal	uinal maya	1728000	0	0,0,1,0,0,0,0,0,0	time	0	0
+maya_tun	tun	tun maya	31104000	0	0,0,1,0,0,0,0,0,0	time	0	0
+maya_katun	katun	katun maya	622080000	0	0,0,1,0,0,0,0,0,0	time	0	0
+maya_baktun	baktun	baktun maya	12441600000	0	0,0,1,0,0,0,0,0,0	time	0	0
+ghati	ghati	ghati (Inde)	1440	0	0,0,1,0,0,0,0,0,0	time	0	0
+muhurta	muhurta	muhurta (Inde)	2880	0	0,0,1,0,0,0,0,0,0	time	0	0
+prahar	prahar	prahar (Inde)	10800	0	0,0,1,0,0,0,0,0,0	time	0	0
+jubilee	jubilé	jubilé|jubilee	1577880000	0	0,0,1,0,0,0,0,0,0	time	0	0
+score_yr	score	score (20 ans)	631152000	0	0,0,1,0,0,0,0,0,0	time	0	0
+aeon	éon	éon|eon|aeon	315576	0	0,0,1,0,0,0,0,0,0	time	0	0
+galactic_yr	an gal.	année galactique|galactic year	7258248000000000	0	0,0,1,0,0,0,0,0,0	time	0	0
+ms_frame	trame	trame vidéo 24p	0.041666666666666664	0	0,0,1,0,0,0,0,0,0	time	0	0
+heartbeat	battement	battement de cœur (au repos)|heartbeat	0.83333333333333337	0	0,0,1,0,0,0,0,0,0	time	0	0
+blink	clignement	clignement d'œil|blink	0.10000000000000001	0	0,0,1,0,0,0,0,0,0	time	0	0
+sidereal_h	h sid.	heure sidérale|sidereal hour	3590.1700000000001	0	0,0,1,0,0,0,0,0,0	time	0	0
+lunar_day	jour lun.	jour lunaire|lunar day	2551442.8999999999	0	0,0,1,0,0,0,0,0,0	time	0	0
+bohr_v	v_Bohr	vitesse de Bohr|bohr velocity	2187691.26364	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+walk	marche	vitesse de marche moyenne|walking speed	1.3999999999999999	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+cheetah	guépard	vitesse du guépard|cheetah	29	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+tgv_rec	TGV rec.	record du TGV (2007)	159.66666666666666	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+speed_iss	ISS	vitesse de l'ISS|iss speed	7660	0	1,0,-1,0,0,0,0,0,0	speed	0	0
+sthene	sn	sthène|sthene	1000	0	1,1,-2,0,0,0,0,0,0	force	0	0
+f_atomic	a.u.(F)	unité atomique de force|atomic unit of force	8.2387234982999996e-8	0	1,1,-2,0,0,0,0,0,0	force	0	0
+kp	kp	kilopond|kp	9.8066499999999994	0	1,1,-2,0,0,0,0,0,0	force	0	0
+psig	psig	psi relatif (jauge)|psig|pound per square inch gauge	6894.7572931679997	101325	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+barg	barg	bar relatif (jauge)|barg	100000	101325	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+kpag	kPag	kilopascal relatif|kPag	1000	101325	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+msw	msw	mètre d'eau de mer|msw	10000	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+fsw	fsw	pied d'eau de mer|fsw	3070.4545454545455	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+mtorr	mTorr	millitorr|mTorr	0.13332236842105263	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+p_planck	P_Pl	pression de Planck|planck pressure	4.6330899999999999e+113	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+p_atomic	a.u.(P)	unité atomique de pression|atomic unit of pressure	29421015697000	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+p_everest	P Everest	pression au sommet de l'Everest|everest summit	33700	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+p_tire_car	pneu auto	pression de pneu de voiture (typique)	220000	0	-1,1,-2,0,0,0,0,0,0	pressure	0	0
+foe	foe	foe (supernova)|bethe	1.0000000000000001e+44	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+gge	GGE	équivalent essence (gallon)|gallon of gasoline equivalent	121320000.00000001	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+kt_tnt_e	kt TNT	kilotonne de TNT|kiloton	4184000000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+mt_tnt_e	Mt TNT	mégatonne de TNT|megaton	4184000000000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+sugar_cube_e	sucre (kcal)	morceau de sucre (énergie)	79.495999999999995	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+baguette_e	baguette (E)	baguette de pain (énergie)	2928800	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+liter_diesel	L gazole	litre de gazole (contenu énergétique)	36000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+liter_gasoline	L essence	litre d'essence (contenu énergétique)	32000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+m3_gas	m³ gaz	mètre cube de gaz naturel (PCS)	38000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+kg_wood	kg bois	kilogramme de bois sec (PCI)	16000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+kg_u235	kg U-235	fission de 1 kg d'uranium 235|u235 fission	82000000000000	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+e_mc2_g	m·c² (1 g)	énergie de masse de 1 gramme|mass energy of 1 g	89875517873681.766	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+hartree_mol	Eₕ/mol	hartree par mole	2625499.6394798253	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+kcal_mol_e	kcal/mol	kilocalorie par mole	4184	0	2,1,-2,0,0,0,0,0,0	energy	0	0
+btu_min	BTU/min	BTU par minute	17.584264210333334	0	2,1,-3,0,0,0,0,0,0	power	0	0
+btu_s	BTU/s	BTU par seconde	1055.05585262	0	2,1,-3,0,0,0,0,0,0	power	0	0
+lusec	lusec	lusec	0.00013332240000000001	0	2,1,-3,0,0,0,0,0,0	power	0	0
+hp_water	hp (eau)	cheval-vapeur hydraulique|water horsepower	746.04300000000001	0	2,1,-3,0,0,0,0,0,0	power	0	0
+kw_house	foyer FR	consommation moyenne d'un foyer français|average home	540	0	2,1,-3,0,0,0,0,0,0	power	0	0
+human_rest	humain	puissance d'un humain au repos|resting human	80	0	2,1,-3,0,0,0,0,0,0	power	0	0
+tgv_p	rame TGV	puissance d'une rame TGV	9280000	0	2,1,-3,0,0,0,0,0,0	power	0	0
+reactor	réacteur 900	réacteur nucléaire (900 MW)	900000000	0	2,1,-3,0,0,0,0,0,0	power	0	0
+global_p	monde	consommation énergétique mondiale|world power	19000000000000	0	2,1,-3,0,0,0,0,0,0	power	0	0
+eV_T	eV (T)	électronvolt (température)|electronvolt temperature	11604.518121550882	0	0,0,0,0,1,0,0,0,0	temperature	0	0
+degSun	T☉	température de surface du Soleil	5772	0	0,0,0,0,1,0,0,0,0	temperature	0	0
+degCMB	T_CMB	température du fond diffus cosmologique	2.7254999999999998	0	0,0,0,0,1,0,0,0,0	temperature	0	0
+cps	cps	cycle par seconde|cycles per second	1	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+spm	spm	coups par minute|strokes per minute	0.016666666666666666	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+per_h	h⁻¹	par heure|per hour	0.00027777777777777778	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+per_d	j⁻¹	par jour|per day	0.000011574074074074073	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+per_yr	an⁻¹	par an|per year	3.1688087814028947e-8	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+clk_3ghz	CPU 3 GHz	processeur typique (3 GHz)	3000000000	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+mains_eu	secteur EU	fréquence du secteur (Europe)	50	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+mains_us	secteur US	fréquence du secteur (USA)	60	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+la440	La3	La 440 (diapason)|concert A	440	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+do_mid	Do3	Do central|middle C	261.62560000000002	0	0,0,-1,0,0,0,0,0,0	frequency	0	0
+floppy_360	disq. 360K	disquette 5¼″ (360 Kio)	2949120	0	0,0,0,0,0,0,0,0,1	info	0	0
+floppy_720	disq. 720K	disquette 3½″ (720 Kio)	5898240	0	0,0,0,0,0,0,0,0,1	info	0	0
+floppy_12	disq. 1,2M	disquette 5¼″ (1,2 Mo)	9830400	0	0,0,0,0,0,0,0,0,1	info	0	0
+dvd_dl	DVD DL	DVD double couche|dvd dl	68320000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+bd_dl	BD DL	Blu-ray double couche	400000000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+bd_xl	BD XL	Blu-ray XL (100 Go)	800000000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+lto9	LTO-9	cartouche LTO-9	144000000000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+cd_audio	CD audio	CD audio (80 min)	5872025600	0	0,0,0,0,0,0,0,0,1	info	0	0
+zip100	Zip 100	disquette Zip 100	805306368	0	0,0,0,0,0,0,0,0,1	info	0	0
+base_pair	pb	paire de bases (ADN)|dna base pair	2	0	0,0,0,0,0,0,0,0,1	info	0	0
+crumb	crumb	crumb (2 bits)	2	0	0,0,0,0,0,0,0,0,1	info	0	0
+word32	mot32	mot de 32 bits	32	0	0,0,0,0,0,0,0,0,1	info	0	0
+word128	mot128	mot de 128 bits	128	0	0,0,0,0,0,0,0,0,1	info	0	0
+uuid	UUID	identifiant UUID	128	0	0,0,0,0,0,0,0,0,1	info	0	0
+sha256	SHA-256	empreinte SHA-256	256	0	0,0,0,0,0,0,0,0,1	info	0	0
+punch_card	carte perf.	carte perforée (80 colonnes)	640	0	0,0,0,0,0,0,0,0,1	info	0	0
+ascii_page	page	page de texte (≈ 2 000 caractères)	16000	0	0,0,0,0,0,0,0,0,1	info	0	0
+song_mp3	chanson MP3	chanson MP3 (3 min, 128 kbit/s)	23040000	0	0,0,0,0,0,0,0,0,1	info	0	0
+photo_12mp	photo	photo JPEG de 12 Mpx (≈ 4 Mo)	32000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+movie_hd	film HD	film HD (≈ 4 Go)	32000000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+wikipedia_fr_txt	Wikipédia FR	Wikipédia en français (texte, ≈ 25 Go)	200000000000	0	0,0,0,0,0,0,0,0,1	info	0	0
+dial56	modem 56k	modem 56k	56000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+isdn_b	RNIS B	canal RNIS (B)	64000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+isdn_2b	RNIS 2B	RNIS (2B)	128000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+adsl2	ADSL2+	ADSL2+ (descendant)	24000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+ds3	DS3	DS3 / T3	44736000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+wifi4	Wi-Fi 4	Wi-Fi 4 (802.11n, théorique)	600000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+wifi5	Wi-Fi 5	Wi-Fi 5 (802.11ac, théorique)	3467000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+wifi6	Wi-Fi 6	Wi-Fi 6 (802.11ax, théorique)	9600000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+lte_cat4	4G cat.4	LTE (4G, cat. 4)	150000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+nvme4	NVMe 4.0	SSD NVMe PCIe 4.0 ×4 (théorique)	63040000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+hdmi21	HDMI 2.1	HDMI 2.1	48000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+usb3_20	USB 3.2×2	USB 3.2 Gen 2×2	20000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+eth25g	Eth 25G	Ethernet 25 Gbit/s	25000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+eth100g	Eth 100G	Ethernet 100 Gbit/s	100000000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+cd_1x	CD 1×	lecteur CD 1×	1228800	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+dvd_1x	DVD 1×	lecteur DVD 1×	11080000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+bd_1x	BD 1×	lecteur Blu-ray 1×	36000000	0	0,0,-1,0,0,0,0,0,1	datarate	0	0
+gilbert_c	seuil perception	courant de 1 mA (seuil de perception)	0.001	0	0,0,0,1,0,0,0,0,0	current	0	0
+fuse_10	disj. 10 A	disjoncteur 10 A	10	0	0,0,0,1,0,0,0,0,0	current	0	0
+fuse_16	disj. 16 A	disjoncteur 16 A	16	0	0,0,0,1,0,0,0,0,0	current	0	0
+fuse_32	disj. 32 A	disjoncteur 32 A	32	0	0,0,0,1,0,0,0,0,0	current	0	0
+v_mains_eu	secteur 230	tension du secteur (Europe)	230	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_mains_us	secteur 120	tension du secteur (USA)	120	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_aa	pile AA	pile AA/AAA (alcaline)	1.5	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_car	batt. auto	batterie auto	12	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_usb	USB 5 V	USB (5 V)	5	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_liion	Li-ion	cellule Li-ion	3.7000000000000002	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_lightning	foudre	foudre (ordre de grandeur)	100000000	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+v_hvdc	THT 400	ligne THT 400 kV	400000	0	2,1,-3,-1,0,0,0,0,0	voltage	0	0
+r_body	corps sec	résistance du corps humain (sèche)	100000	0	2,1,-3,-2,0,0,0,0,0	resistance	0	0
+r_copper_km	Cu 1,5/km	fil cuivre 1,5 mm² sur 1 km	11.6	0	2,1,-3,-2,0,0,0,0,0	resistance	0	0
+planck_c	C_Pl	capacité de Planck|planck capacitance	1.8e-45	0	-2,-1,4,2,0,0,0,0,0	capacitance	0	0
+candle_uk	cd (UK)	candela du Royaume-Uni|candle uk	0.98099999999999998	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+violle	violle	violle	20.170000000000002	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+bougie_decimale	bougie déc.	bougie décimale|decimal candle	1	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+led_5mm	LED	LED 5 mm (typique)	0.02	0	0,0,0,0,0,0,1,0,0	luminous	0	0
+lx_moon	pleine lune	pleine lune	0.25	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+lx_office	bureau	bureau éclairé (norme 500 lx)	500	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+lx_sun	soleil	plein soleil	100000	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+lx_overcast	ciel couvert	ciel couvert	10000	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+lx_street	rue	rue éclairée	10	0	-2,0,0,0,0,0,1,2,0	illum	0	0
+xray_chest	radio thorax	radiographie du thorax	0.0001	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+ct_scan	scanner	scanner abdominal	0.01	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+mammo	mammo	mammographie	0.00040000000000000002	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+limit_public	limite public	limite annuelle pour le public (France)	0.001	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+limit_worker	limite travailleur	limite annuelle pour les travailleurs	0.02	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+lethal_dose	DL50	dose létale aiguë (≈ 50 % à 30 j)	4.5	0	2,0,-2,0,0,0,0,0,0	doseeq	0	0
+banana_act	banane	activité d'une banane (K-40)	15	0	0,0,-1,0,0,0,0,0,0	activity	0	0
+human_act	corps humain	activité naturelle du corps humain (70 kg)	8000	0	0,0,-1,0,0,0,0,0,0	activity	0	0
+smoke_det	détect. fumée	détecteur de fumée ionique (Am-241)	37000	0	0,0,-1,0,0,0,0,0,0	activity	0	0
+kmol_a	kmol_	kilomole|kmol	1000	0	0,0,0,0,0,1,0,0,0	amount	0	0
+avogadro_amt	N_A entités	nombre d'Avogadro d'entités (1 mole)	1	0	0,0,0,0,0,1,0,0,0	amount	0	0
+wood_k	bois	conductivité du bois (typique)	0.14999999999999999	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+air_k	air	conductivité de l'air	0.025999999999999999	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+cu_k	cuivre	conductivité du cuivre	401	0	1,1,-3,0,-1,0,0,0,0	thermcond	0	0
+inv_m	m⁻¹	mètre à la moins un|inverse mètre|reciprocal metre	1	0	-1,0,0,0,0,0,0,0,0	vergence	1	0
+dioptre	δ	dioptrie|diopter	1	0	-1,0,0,0,0,0,0,0,0	vergence	0	0
+kayser	cm⁻¹	kayser|wavenumber cm-1	100	0	-1,0,0,0,0,0,0,0,0	vergence	0	0
+inv_angstrom	Å⁻¹	angström à la moins un	10000000000	0	-1,0,0,0,0,0,0,0,0	vergence	0	0
+rydberg_const	R∞	constante de Rydberg|rydberg constant	10973731.568159999	0	-1,0,0,0,0,0,0,0,0	vergence	0	0
+inv_a0	a₀⁻¹	bohr à la moins un	18897261246.257702	0	-1,0,0,0,0,0,0,0,0	vergence	0	0
+F_m	F/m	farad par mètre|farad per metre	1	0	-3,-1,4,2,0,0,0,0,0	permittivity	0	0
+eps0	ε₀	permittivité du vide|vacuum permittivity	8.8541878128000006e-12	0	-3,-1,4,2,0,0,0,0,0	permittivity	0	0
+statF_cm	statF/cm	statfarad par centimètre	1.11265005605e-10	0	-3,-1,4,2,0,0,0,0,0	permittivity	0	0
+H_m	H/m	henry par mètre|henry per metre	1	0	1,1,-2,-2,0,0,0,0,0	permeability	0	0
+mu0	µ₀	perméabilité du vide|vacuum permeability	0.0000012566370621199999	0	1,1,-2,-2,0,0,0,0,0	permeability	0	0
+N_A2	N/A²	newton par ampère carré	1	0	1,1,-2,-2,0,0,0,0,0	permeability	0	0
+mu0_4pi	µ₀/4π	µ₀/4π (constante CGS-SI)	9.9999999999999995e-8	0	1,1,-2,-2,0,0,0,0,0	permeability	0	0
+lm_W	lm/W	lumen par watt|lumen per watt	1	0	-2,-1,3,0,0,0,1,2,0	lumeff	0	0
+k_max	Kₘ	efficacité lumineuse maximale (555 nm)|maximum luminous efficacy	683.00199999999995	0	-2,-1,3,0,0,0,1,2,0	lumeff	0	0
+led_eff	LED	LED blanche (typique)	120	0	-2,-1,3,0,0,0,1,2,0	lumeff	0	0
+incand_eff	incandescente	lampe à incandescence (typique)	14	0	-2,-1,3,0,0,0,1,2,0	lumeff	0	0
+fluo_eff	fluo	tube fluorescent (typique)	80	0	-2,-1,3,0,0,0,1,2,0	lumeff	0	0
+sodium_eff	sodium BP	lampe sodium basse pression	180	0	-2,-1,3,0,0,0,1,2,0	lumeff	0	0
+inv_K	K⁻¹	par kelvin|per kelvin	1	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+inv_degF	°F⁻¹	par degré Fahrenheit|per degree fahrenheit	1.8	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+ppm_K	ppm/K	ppm par kelvin|ppm per kelvin	9.9999999999999995e-7	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+pct_K	%/K	pour cent par kelvin|percent per kelvin	0.01	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+alpha_steel	acier	acier (typique)	0.000012	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+alpha_alu	alu	aluminium	0.000023	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+alpha_glass	verre	verre ordinaire	0.0000090000000000000002	0	0,0,0,0,-1,0,0,0,0	thermexp	0	0
+rad_s2	rad/s²	radian par seconde carrée	1	0	0,0,-2,0,0,0,0,1,0	angaccel	0	0
+deg_s2	°/s²	degré par seconde carrée	0.017453292519943295	0	0,0,-2,0,0,0,0,1,0	angaccel	0	0
+rpm_s	rpm/s	tour par minute par seconde|rpm per second	0.10471975511965977	0	0,0,-2,0,0,0,0,1,0	angaccel	0	0
+rps2	tr/s²	tour par seconde carrée	6.2831853071795862	0	0,0,-2,0,0,0,0,1,0	angaccel	0	0
+kg_m2	kg·m²	kilogramme mètre carré	1	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+g_cm2	g·cm²	gramme centimètre carré	9.9999999999999995e-8	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+lb_ft2	lb·ft²	livre pied carré	0.042140110093804806	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+lb_in2	lb·in²	livre pouce carré	0.00029263965342919999	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+slug_ft2	slug·ft²	slug pied carré	1.3558179485909376	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+oz_in2	oz·in²	once pouce carré	0.000018289978339324999	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+amu_A2	u·Å²	u·Å² (moléculaire)	1.6605390666e-47	0	2,1,0,0,0,0,0,0,0	inertia	0	0
+m_s3	m/s³	mètre par seconde cube	1	0	1,0,-3,0,0,0,0,0,0	jerk	0	0
+g_s	g/s	g par seconde	9.8066499999999994	0	1,0,-3,0,0,0,0,0,0	jerk	0	0
+ft_s3	ft/s³	pied par seconde cube	0.30480000000000002	0	1,0,-3,0,0,0,0,0,0	jerk	0	0
+cm_s3	cm/s³	centimètre par seconde cube	0.01	0	1,0,-3,0,0,0,0,0,0	jerk	0	0

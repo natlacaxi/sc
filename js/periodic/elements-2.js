@@ -1,0 +1,20 @@
+TS.Elements.add([
+  [19, "K", "Potassium", 39.098, "alk", 336.53, 1032, 0.862, 0.82, 4.341, 1807, "Essentiel aux nerfs et aux muscles ; engrais."],
+  [20, "Ca", "Calcium", 40.078, "ae", 1115, 1757, 1.55, 1.00, 6.113, 1808, "Os, dents, coquilles, ciment."],
+  [21, "Sc", "Scandium", 44.956, "tm", 1814, 3109, 2.985, 1.36, 6.561, 1879, "Alliages aluminium-scandium ultralégers ; éclairage de stade."],
+  [22, "Ti", "Titane", 47.867, "tm", 1941, 3560, 4.506, 1.54, 6.828, 1791, "Léger et résistant : implants médicaux, avions."],
+  [23, "V", "Vanadium", 50.942, "tm", 2183, 3680, 6.11, 1.63, 6.746, 1801, "Aciers à outils très résistants."],
+  [24, "Cr", "Chrome", 51.996, "tm", 2180, 2944, 7.15, 1.66, 6.767, 1797, "Acier inoxydable, chromage."],
+  [25, "Mn", "Manganèse", 54.938, "tm", 1519, 2334, 7.21, 1.55, 7.434, 1774, "Aciers ; piles alcalines."],
+  [26, "Fe", "Fer", 55.845, "tm", 1811, 3134, 7.874, 1.83, 7.902, null, "Acier ; cœur de la Terre ; hémoglobine."],
+  [27, "Co", "Cobalt", 58.933, "tm", 1768, 3200, 8.90, 1.88, 7.881, 1735, "Batteries, aimants, pigment bleu."],
+  [28, "Ni", "Nickel", 58.693, "tm", 1728, 3186, 8.908, 1.91, 7.640, 1751, "Pièces de monnaie, aciers inoxydables, batteries."],
+  [29, "Cu", "Cuivre", 63.546, "tm", 1357.77, 2835, 8.96, 1.90, 7.726, null, "Excellent conducteur : câbles électriques."],
+  [30, "Zn", "Zinc", 65.38, "tm", 692.68, 1180, 7.14, 1.65, 9.394, 1746, "Galvanisation, laiton, piles."],
+  [31, "Ga", "Gallium", 69.723, "ptm", 302.91, 2673, 5.91, 1.81, 5.999, 1875, "Fond dans la main ; LED et puces."],
+  [32, "Ge", "Germanium", 72.630, "md", 1211.40, 3106, 5.323, 2.01, 7.899, 1886, "Fibres optiques, premiers transistors."],
+  [33, "As", "Arsenic", 74.922, "md", 1090, 887, 5.727, 2.18, 9.789, 1250, "Toxique ; semi-conducteurs (GaAs). Se sublime vers 887 K."],
+  [34, "Se", "Sélénium", 78.971, "nm", 453, 958, 4.81, 2.55, 9.752, 1817, "Cellules photoélectriques ; oligo-élément."],
+  [35, "Br", "Brome", 79.904, "hal", 265.8, 332.0, 3.122, 2.96, 11.814, 1826, "Liquide brun-rouge ; retardateurs de flamme."],
+  [36, "Kr", "Krypton", 83.798, "ng", 115.79, 119.93, 0.003733, 3.00, 14.000, 1898, "Gaz rare ; son spectre définissait le mètre de 1960 à 1983."]
+]);

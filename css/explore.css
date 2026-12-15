@@ -1,0 +1,5 @@
+/* Explorer */
+.exbody { margin-bottom: 1rem; } .qhead { margin-top: .6rem; } .cards { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.ucard { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem; } .ucard h3 { display: flex; gap: .4rem; align-items: baseline; flex-wrap: wrap; } .ucard code { color: var(--accent); }
+.ptable td.ds { min-width: 14rem; color: var(--muted); font-size: .85rem; }
+.fam { margin-top: 1rem; }

@@ -1,0 +1,20 @@
+TS.Elements.add([
+  [37, "Rb", "Rubidium", 85.468, "alk", 312.46, 961, 1.532, 0.82, 4.177, 1861, "Horloges atomiques."],
+  [38, "Sr", "Strontium", 87.62, "ae", 1050, 1655, 2.64, 0.95, 5.695, 1790, "Rouge des feux d'artifice."],
+  [39, "Y", "Yttrium", 88.906, "tm", 1799, 3609, 4.472, 1.22, 6.217, 1794, "Phosphores d'écrans, lasers YAG."],
+  [40, "Zr", "Zirconium", 91.224, "tm", 2128, 4682, 6.52, 1.33, 6.634, 1789, "Gaines de combustibles nucléaires ; zircone."],
+  [41, "Nb", "Niobium", 92.906, "tm", 2750, 5017, 8.57, 1.6, 6.759, 1801, "Supraconducteurs ; aciers alliés."],
+  [42, "Mo", "Molybdène", 95.95, "tm", 2896, 4912, 10.28, 2.16, 7.092, 1778, "Aciers à haute résistance ; catalyseur."],
+  [43, "Tc", "Technétium", 98, "tm", 2430, 4538, 11.5, 1.9, 7.28, 1937, "Premier élément artificiel ; imagerie médicale (Tc-99m)."],
+  [44, "Ru", "Ruthénium", 101.07, "tm", 2607, 4423, 12.45, 2.2, 7.360, 1844, "Contacts électriques, catalyseurs."],
+  [45, "Rh", "Rhodium", 102.91, "tm", 2237, 3968, 12.41, 2.28, 7.459, 1803, "Pots catalytiques ; très rare et très cher."],
+  [46, "Pd", "Palladium", 106.42, "tm", 1828.05, 3236, 12.023, 2.20, 8.337, 1803, "Pots catalytiques ; absorbe l'hydrogène."],
+  [47, "Ag", "Argent", 107.87, "tm", 1234.93, 2435, 10.49, 1.93, 7.576, null, "Meilleur conducteur électrique ; bijoux, photographie."],
+  [48, "Cd", "Cadmium", 112.41, "tm", 594.22, 1040, 8.65, 1.69, 8.994, 1817, "Piles Ni-Cd ; toxique."],
+  [49, "In", "Indium", 114.82, "ptm", 429.75, 2345, 7.31, 1.78, 5.786, 1863, "Écrans tactiles (oxyde d'indium-étain)."],
+  [50, "Sn", "Étain", 118.71, "ptm", 505.08, 2875, 7.265, 1.96, 7.344, null, "Soudure, boîtes de conserve, bronze."],
+  [51, "Sb", "Antimoine", 121.76, "md", 903.78, 1860, 6.697, 2.05, 8.608, null, "Retardateurs de flamme ; alliages durcis."],
+  [52, "Te", "Tellure", 127.60, "md", 722.66, 1261, 6.24, 2.1, 9.010, 1782, "Panneaux solaires CdTe."],
+  [53, "I", "Iode", 126.90, "hal", 386.85, 457.4, 4.93, 2.66, 10.451, 1811, "Hormones thyroïdiennes ; désinfectant."],
+  [54, "Xe", "Xénon", 131.29, "ng", 161.40, 165.05, 0.005887, 2.6, 12.130, 1898, "Lampes flash, propulsion ionique des satellites."]
+]);

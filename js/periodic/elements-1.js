@@ -1,0 +1,20 @@
+TS.Elements.add([
+  [1, "H", "Hydrogène", 1.008, "nm", 13.99, 20.271, 0.00008988, 2.20, 13.598, 1766, "Élément le plus abondant de l'Univers ; carburant des étoiles."],
+  [2, "He", "Hélium", 4.0026, "ng", 0.95, 4.222, 0.0001785, null, 24.587, 1868, "Gaz inerte plus léger que l'air ; refroidit les aimants d'IRM."],
+  [3, "Li", "Lithium", 6.94, "alk", 453.65, 1603, 0.534, 0.98, 5.392, 1817, "Métal le plus léger ; batteries rechargeables."],
+  [4, "Be", "Béryllium", 9.0122, "ae", 1560, 2742, 1.85, 1.57, 9.323, 1798, "Léger et rigide ; miroirs du télescope James Webb."],
+  [5, "B", "Bore", 10.81, "md", 2349, 4200, 2.34, 2.04, 8.298, 1808, "Verres borosilicatés, détergents, engrais."],
+  [6, "C", "Carbone", 12.011, "nm", 3823, 4098, 2.267, 2.55, 11.260, null, "Base de la chimie organique ; diamant, graphite, graphène."],
+  [7, "N", "Azote", 14.007, "nm", 63.15, 77.36, 0.0012506, 3.04, 14.534, 1772, "78 % de l'air ; engrais et explosifs."],
+  [8, "O", "Oxygène", 15.999, "nm", 54.36, 90.20, 0.001429, 3.44, 13.618, 1774, "21 % de l'air ; indispensable à la respiration."],
+  [9, "F", "Fluor", 18.998, "hal", 53.53, 85.03, 0.001696, 3.98, 17.423, 1886, "L'élément le plus électronégatif ; dentifrices et téflon."],
+  [10, "Ne", "Néon", 20.180, "ng", 24.56, 27.07, 0.0008999, null, 21.565, 1898, "Enseignes lumineuses rouge-orangé."],
+  [11, "Na", "Sodium", 22.990, "alk", 370.87, 1156, 0.971, 0.93, 5.139, 1807, "Réagit violemment avec l'eau ; sel de table (NaCl)."],
+  [12, "Mg", "Magnésium", 24.305, "ae", 923, 1363, 1.738, 1.31, 7.646, 1755, "Alliages légers ; au cœur de la chlorophylle."],
+  [13, "Al", "Aluminium", 26.982, "ptm", 933.47, 2792, 2.70, 1.61, 5.986, 1825, "Métal le plus abondant de la croûte terrestre ; avions, canettes."],
+  [14, "Si", "Silicium", 28.085, "md", 1687, 3538, 2.329, 1.90, 8.152, 1824, "Semi-conducteur de base de l'électronique ; sable, verre."],
+  [15, "P", "Phosphore", 30.974, "nm", 317.30, 553.65, 1.823, 2.19, 10.487, 1669, "Allumettes, engrais, ADN et ATP."],
+  [16, "S", "Soufre", 32.06, "nm", 388.36, 717.87, 2.067, 2.58, 10.360, null, "Acide sulfurique ; vulcanisation du caoutchouc."],
+  [17, "Cl", "Chlore", 35.45, "hal", 171.6, 239.11, 0.003214, 3.16, 12.968, 1774, "Désinfection de l'eau ; PVC ; sel de table."],
+  [18, "Ar", "Argon", 39.948, "ng", 83.80, 87.30, 0.0017837, null, 15.760, 1894, "Gaz inerte des ampoules et des soudures."]
+]);

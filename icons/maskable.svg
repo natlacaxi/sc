@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061233"/>
+      <stop offset="1" stop-color="#020817"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a9b8e6"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58d4ff"/>
+      <stop offset="1" stop-color="#0a55ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+  <!-- T -->
+  <polygon points="104,142 340,142 304,196 66,196" fill="url(#t)"/>
+  <polygon points="156,196 214,196 214,318 172,364 156,364" fill="url(#t)"/>
+  <!-- S -->
+  <path d="M410 222 H282 A31 31 0 0 0 282 284 H370 A31 31 0 0 1 370 346 H236"
+        fill="none" stroke="url(#s)" stroke-width="40" stroke-linejoin="round"/>
+  <!-- point orbital -->
+  <circle cx="414" cy="108" r="24" fill="#2f8cff"/>
+  <circle cx="408" cy="101" r="8" fill="#9fe0ff"/>
+</g>
+</svg>
