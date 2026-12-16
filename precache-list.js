@@ -1,5 +1,5 @@
 /* Fichier généré par tools/python/build_precache.py — ne pas modifier */
-self.TS_VERSION = 'e0a5479b1a09';
+self.TS_VERSION = '1eb06bdbdd8e';
 self.TS_PRECACHE = [
   "./",
   "favicon.ico",
