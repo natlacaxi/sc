@@ -168,3 +168,10 @@ html, body { overflow-x: hidden; max-width: 100%; }
   .card { padding: .8rem; border-radius: 16px; }
   .key { font-size: 1.1rem; }
 }
+
+/* ===== Carte Grandeur : champs bien séparés ===== */
+.chooser { display: flex; flex-direction: column; gap: .8rem; padding: 1rem 1.1rem 1.1rem; }
+.chooser > * { margin: 0; }
+.chooser .lbl { margin-bottom: -.2rem; }
+.chooser .sel-btn, .chooser .gsearch { width: 100%; box-sizing: border-box; min-height: 46px; }
+.chooser .gsearch { margin-top: .2rem; }
