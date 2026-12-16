@@ -67,9 +67,22 @@
     var cardTo = h('div.conv-card.to', h('label.lbl', { for: 'v-to', text: 'Vers' }), vTo, bTo,
       h('button.copy', { type: 'button', 'aria-label': 'Copier le résultat', title: 'Copier', onclick: function () { ui.copy(vTo.value.replace(/ /g, ' '), 'Résultat copié'); } }, ui.icon('copy', 18)));
 
+    var PILLS = ['length', 'mass', 'temperature', 'speed', 'volume', 'area', 'pressure', 'energy', 'power', 'time', 'info', 'angle', 'force', 'density', 'frequency', 'datarate', 'fuel', 'current', 'voltage', 'activity'].filter(function (q) { return U.quantities[q]; });
+    var pills = h('div.qpills', { role: 'tablist', 'aria-label': 'Grandeurs courantes' }, PILLS.map(function (q) {
+      return h('button.qpill', { type: 'button', role: 'tab', 'data-q': q, onclick: function () { qsel.value = q; qsel.dispatchEvent(new Event('change', { bubbles: true })); } }, U.quantities[q].name);
+    }));
+    var POP = [['length', 'mi', 'k:m', 1], ['mass', 'lb', 'k:g', 1], ['temperature', 'degC', 'degF', 21], ['speed', 'k:m/h', 'mi/h', 100], ['pressure', 'atm', 'psi', 1], ['power', 'hp', 'k:W', 1], ['volume', 'gal', 'L', 1], ['length', 'in', 'c:m', 1],
+      ['length', 'ly', 'k:m', 1], ['energy', 'k:Wh', 'M:J', 1], ['info', 'Gi:byte', 'M:byte', 1], ['area', 'acre', 'm^2', 1], ['time', 'yr', 'd', 1], ['mass', 'oz', 'g', 1], ['angle', 'rad', 'deg', 1], ['fuel', 'mpg', 'L/100km', 30]];
+    var popSec = h('section.card.popsec', h('h2', { text: 'Conversions populaires' }), h('div.poptiles', POP.map(function (p) {
+      var v; try { v = U.convert(p[3], p[1], p[2]); var a = U.get(p[1]), b = U.get(p[2]); } catch (e) { return null; }
+      return h('button.poptile', { type: 'button', onclick: function () { ui.go('convertir', { qid: p[0], from: p[1], to: p[2], value: String(p[3]) }); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
+        h('span.pt-from', { text: TS.fmt.number(p[3], { digits: 6, notation: 'auto' }) + ' ' + a.symbol }), h('span.pt-eq', { text: '=' }), h('span.pt-to', { text: TS.fmt.number(v, { digits: 7, notation: 'auto' }) + ' ' + b.symbol }),
+        h('span.pt-name', { text: a.name + ' → ' + b.name }));
+    }).filter(Boolean)));
     root.appendChild(h('div.wrap.conv',
       h('div.view-head', h('h1', { text: 'Convertisseur universel' }),
         h('p.sub', { id: 'conv-stats' })),
+      pills,
       h('div.card.chooser', h('label.lbl', { for: 'qsel', text: 'Grandeur' }), qsel, h('div.gsearch', ui.icon('search', 18), gsearch), gres),
       quick,
       h('div.conv-grid', cardFrom, swap, cardTo),
@@ -77,7 +90,7 @@
       h('div.cols',
         h('section.card', h('h2', { text: 'Comment ça se calcule ?' }), steps),
         h('section.card', h('h2', { text: 'Les unités expliquées' }), infoFrom, infoTo)),
-      h('section.card.eqsec', h('h2', { text: 'Équivalences' }), h('p.hint', { text: 'La même valeur dans les autres unités de la grandeur — touchez une ligne pour la choisir comme unité d\'arrivée.' }), eqBody, eqMore)));
+      h('section.card.eqsec', h('h2', { text: 'Équivalences' }), h('p.hint', { text: 'La même valeur dans les autres unités de la grandeur — touchez une ligne pour la choisir comme unité d\'arrivée.' }), eqBody, eqMore), popSec));
 
     ui.$('#conv-stats', root).textContent = TS.fmt.number(U.stats().total, { digits: 3, notation: 'fixed' }).replace(/,.*$/, '') + ' unités reconnues · ' + U.stats().quantities + ' grandeurs · conversions entre toutes les unités de même dimension';
 
@@ -170,6 +183,7 @@
     function refresh() {
       label(bFrom, st.from); label(bTo, st.to);
       qsel.value = st.qid;
+      ui.$$('.qpill', pills).forEach(function (b) { var on = b.getAttribute('data-q') === st.qid; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
       if (st.edited === 'from') vFrom.value = st.value;
       uinfo(infoFrom, st.from, 'Départ'); uinfo(infoTo, st.to, 'Arrivée');
       compute(); remember(); drawFav();

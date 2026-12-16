@@ -53,7 +53,7 @@
       if (conv) {
         state.vars.ans = conv.value;
         var u = TS.Units.get(conv.unit), f = TS.Units.get(conv.from);
-        return { ok: true, kind: 'unit', value: conv.value, unit: conv.unit,
+        return { ok: true, kind: 'unit', value: conv.value, unit: conv.unit, from: conv.from, input: conv.input,
           text: TS.fmt.number(conv.value, fmtOpts()) + ' ' + u.symbol,
           detail: TS.fmt.number(conv.input, fmtOpts()) + ' ' + f.symbol + ' = ' + TS.fmt.number(conv.value, fmtOpts()) + ' ' + u.symbol };
       }

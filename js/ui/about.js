@@ -44,7 +44,7 @@
       h('section.card', h('h2', { text: 'Précision' }), h('p', { text: 'Les calculs utilisent des nombres à virgule flottante double précision (≈ 15–16 chiffres significatifs). Les facteurs des unités exactes (pouce, livre, calorie thermochimique…) sont définis exactement ; les unités historiques ou régionales sont des valeurs usuelles. Les propriétés des éléments sont des valeurs de référence arrondies : vérifiez-les avant tout usage critique.' })),
       h('section.card', h('h2', { text: 'Code source & outils' }), h('p', { text: 'Le site est écrit en HTML, CSS et JavaScript (en nombreux petits fichiers). Des outils complémentaires en C, Python et Kotlin partagent la même table d’unités :' }),
         h('ul.feat', tools.map(function (t) { return h('li', h('a', { href: t[0], text: t[0] }), ' — ' + t[1]); }))),
-      h('p.hint.center', { text: 'TalcoScientis v' + TS.version + ' · raccourcis : Alt+1 à Alt+5 pour changer d’écran' })));
+      h('p.hint.center', { text: 'TalcoScientis v' + TS.version + ' · commandes : touche « / » ou Ctrl/Cmd+K · Alt+1 à Alt+5 pour changer d’écran' })));
 
     function status() { var el = ui.$('#offline-status', root); if (el) el.textContent = navigator.onLine ? 'Connecté. Une fois chargée, l’application fonctionne aussi hors ligne.' : 'Vous êtes hors ligne : l’application continue de fonctionner.'; }
     window.addEventListener('online', status); window.addEventListener('offline', status); status();

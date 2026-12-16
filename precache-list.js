@@ -1,5 +1,5 @@
 /* Fichier généré par tools/python/build_precache.py — ne pas modifier */
-self.TS_VERSION = '4b5f516869ce';
+self.TS_VERSION = 'e0a5479b1a09';
 self.TS_PRECACHE = [
   "./",
   "favicon.ico",
@@ -11,10 +11,12 @@ self.TS_PRECACHE = [
   "css/calc.css",
   "css/components.css",
   "css/convert.css",
+  "css/cursor.css",
   "css/explore.css",
   "css/fullscreen.css",
   "css/ios-controls.css",
   "css/layout.css",
+  "css/palette.css",
   "css/periodic.css",
   "css/responsive.css",
   "icons/apple-touch-icon.png",
@@ -74,11 +76,13 @@ self.TS_PRECACHE = [
   "js/periodic/elements-model.js",
   "js/ui/about.js",
   "js/ui/app.js",
+  "js/ui/calc-tools.js",
   "js/ui/calc.js",
   "js/ui/convert.js",
   "js/ui/dom.js",
   "js/ui/explore.js",
   "js/ui/install.js",
+  "js/ui/palette.js",
   "js/ui/periodic.js",
   "js/ui/picker.js",
   "js/ui/router.js",

@@ -30,7 +30,7 @@
 
     var tabsEl = h('div.subtabs', { role: 'tablist' });
     var panels = {};
-    var order = [['calc', 'Calcul'], ['bases', 'Bases'], ['stats', 'Statistiques'], ['const', 'Constantes']];
+    var order = [['calc', 'Calcul'], ['bases', 'Bases'], ['stats', 'Statistiques'], ['const', 'Constantes'], ['tools', 'Outils']];
     order.forEach(function (o, i) {
       panels[o[0]] = h('div.panel', { role: 'tabpanel', hidden: i !== 0 });
       tabsEl.appendChild(h('button.subtab' + (i === 0 ? '.active' : ''), { type: 'button', role: 'tab', 'data-p': o[0], 'aria-selected': String(i === 0), onclick: function () { show(o[0]); } }, o[1]));
@@ -41,7 +41,8 @@
     }
     root.appendChild(h('div.wrap', h('div.view-head', h('h1', { text: 'Calculatrice professionnelle' }),
       h('p.sub', { text: 'Fonctions scientifiques, conversions d’unités intégrées (12 km → mi), bases, statistiques et constantes physiques.' })),
-      tabsEl, panels.calc, panels.bases, panels.stats, panels.const));
+      tabsEl, panels.calc, panels.bases, panels.stats, panels.const, panels.tools));
+    if (ui.buildCalcTools) ui.buildCalcTools(panels.tools);
 
     /* ------------------------------ CALCUL ------------------------------ */
     (function () {
