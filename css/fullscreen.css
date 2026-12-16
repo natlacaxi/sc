@@ -127,3 +127,19 @@ header .actions, .hdr-actions, header > div:last-child { gap: .6rem; }
 .card .btn, .card .chip { margin-bottom: 0; }
 .card > .btn:not(:last-child) { margin-right: .5rem; }
 .eqgrid + .btn, .eqgrid ~ .btn { margin-top: .9rem; }
+
+/* ===== Convertir : pastilles sans débordement, cartes espacées ===== */
+.qpills { flex-wrap: wrap; overflow: visible; margin: 0 0 1.2rem; padding: .2rem 0; scroll-snap-type: none; }
+@media (max-width: 719px) {
+  .qpills { flex-wrap: nowrap; overflow-x: auto; margin: 0 -12px 1.1rem; padding: .3rem 12px .6rem; }
+}
+.wrap.conv > * { margin-top: 0; margin-bottom: 1rem; }
+.wrap.conv > .cols { margin-bottom: 0; }
+.wrap.conv .card, .wrap.conv .cols > * { margin-bottom: 1rem; }
+.wrap.conv .cols { display: grid; gap: 1rem; }
+.wrap.conv .cols .card { margin: 0; }
+@media (min-width: 1100px) { .wrap.conv { column-gap: 2rem; row-gap: 0; } }
+html, body { overflow-x: hidden; max-width: 100%; }
+.wrap.conv > .cols { margin-bottom: 1rem; }
+.wrap.conv > .eqsec { margin-top: 1rem; }
+@media (min-width: 1100px) { .wrap.conv > .eqsec { margin-top: 1.2rem; } }
